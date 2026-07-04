@@ -1,0 +1,1001 @@
+Order_ID,Order_Date,Customer,Region,State,Category,Product,Quantity,Sales,Profit
+ORD00001,2025-12-09,Customer_16,South,California,Office Supplies,Printer,2,90,19.73
+ORD00002,2025-07-02,Customer_2,North,California,Office Supplies,Paper,2,1248,220.07
+ORD00003,2025-12-21,Customer_45,West,California,Electronics,Headphones,9,2007,396.01
+ORD00004,2025-07-11,Customer_18,South,California,Electronics,Monitor,3,2202,166.37
+ORD00005,2025-06-20,Customer_17,North,Florida,Furniture,Chair,2,774,227.0
+ORD00006,2025-05-27,Customer_41,East,Illinois,Furniture,Desk,2,1170,264.59
+ORD00007,2025-02-28,Customer_15,North,Florida,Electronics,Monitor,4,1264,206.48
+ORD00008,2025-06-07,Customer_43,East,Texas,Furniture,Desk,3,1197,219.69
+ORD00009,2025-07-09,Customer_60,South,New York,Electronics,Laptop,3,1479,158.64
+ORD00010,2025-05-03,Customer_14,East,California,Electronics,Headphones,6,2580,384.18
+ORD00011,2025-05-05,Customer_16,East,Illinois,Office Supplies,Notebook,8,1328,364.48
+ORD00012,2025-03-17,Customer_32,North,Texas,Furniture,Chair,6,1464,129.14
+ORD00013,2025-02-13,Customer_25,West,Illinois,Electronics,Monitor,7,4410,1291.11
+ORD00014,2025-09-25,Customer_18,East,Texas,Electronics,Monitor,2,1436,227.88
+ORD00015,2025-12-09,Customer_33,South,Illinois,Furniture,Chair,1,759,203.13
+ORD00016,2025-04-05,Customer_24,South,Illinois,Furniture,Chair,9,5787,1155.87
+ORD00017,2025-06-27,Customer_52,East,California,Furniture,Chair,1,134,14.77
+ORD00018,2025-12-16,Customer_53,North,Illinois,Office Supplies,Paper,2,214,17.57
+ORD00019,2025-05-17,Customer_56,West,California,Furniture,Desk,9,1701,388.23
+ORD00020,2025-09-15,Customer_8,South,California,Furniture,Chair,6,2808,377.74
+ORD00021,2025-10-08,Customer_1,North,Texas,Office Supplies,Paper,9,2295,153.42
+ORD00022,2025-09-08,Customer_18,West,California,Electronics,Phone,6,552,127.42
+ORD00023,2025-04-26,Customer_31,West,California,Office Supplies,Printer,10,5040,374.13
+ORD00024,2025-07-15,Customer_56,North,Texas,Furniture,Chair,6,2718,409.48
+ORD00025,2025-04-07,Customer_35,West,California,Furniture,Cabinet,2,548,52.54
+ORD00026,2025-08-26,Customer_56,North,Texas,Furniture,Chair,4,388,113.39
+ORD00027,2025-08-16,Customer_14,West,Texas,Electronics,Phone,3,1308,189.32
+ORD00028,2025-05-14,Customer_45,West,California,Furniture,Desk,5,2425,301.13
+ORD00029,2025-09-02,Customer_48,East,Texas,Electronics,Laptop,10,7730,1515.42
+ORD00030,2025-01-17,Customer_6,South,Texas,Office Supplies,Printer,9,1629,356.43
+ORD00031,2025-10-08,Customer_38,North,Illinois,Electronics,Laptop,7,994,153.88
+ORD00032,2025-06-09,Customer_14,East,California,Office Supplies,Pen,10,5550,826.65
+ORD00033,2025-06-25,Customer_60,North,Texas,Office Supplies,Notebook,5,2440,500.91
+ORD00034,2025-09-07,Customer_33,East,California,Office Supplies,Pen,2,190,51.34
+ORD00035,2025-03-15,Customer_54,East,Illinois,Electronics,Laptop,6,1866,404.86
+ORD00036,2025-02-05,Customer_17,North,Texas,Office Supplies,Paper,5,3495,412.71
+ORD00037,2025-06-07,Customer_44,East,Illinois,Office Supplies,Notebook,4,3016,340.15
+ORD00038,2025-07-27,Customer_18,North,Texas,Electronics,Monitor,2,1338,324.84
+ORD00039,2025-12-15,Customer_36,West,Illinois,Office Supplies,Printer,5,925,72.12
+ORD00040,2025-01-27,Customer_24,South,Florida,Office Supplies,Paper,3,1734,104.83
+ORD00041,2025-04-22,Customer_16,North,New York,Furniture,Cabinet,1,386,113.28
+ORD00042,2025-03-26,Customer_52,South,Florida,Office Supplies,Printer,3,786,74.54
+ORD00043,2025-12-26,Customer_16,East,California,Furniture,Chair,7,4935,718.71
+ORD00044,2025-04-27,Customer_59,West,New York,Electronics,Monitor,8,1976,504.14
+ORD00045,2025-11-07,Customer_26,East,New York,Electronics,Laptop,4,176,51.34
+ORD00046,2025-09-13,Customer_44,East,Texas,Furniture,Chair,6,4056,1092.12
+ORD00047,2025-05-02,Customer_7,West,New York,Furniture,Table,3,1842,293.06
+ORD00048,2025-10-07,Customer_17,North,Florida,Office Supplies,Printer,2,828,149.02
+ORD00049,2025-07-03,Customer_43,East,Illinois,Office Supplies,Pen,4,1568,338.45
+ORD00050,2025-05-22,Customer_27,East,Florida,Electronics,Monitor,5,2695,508.29
+ORD00051,2025-07-22,Customer_48,South,Illinois,Electronics,Monitor,7,4900,742.44
+ORD00052,2025-04-14,Customer_51,East,Florida,Electronics,Headphones,5,1565,251.25
+ORD00053,2025-12-06,Customer_43,North,New York,Electronics,Monitor,9,4536,332.7
+ORD00054,2025-04-05,Customer_2,North,California,Electronics,Headphones,5,1250,253.52
+ORD00055,2025-11-19,Customer_13,West,Florida,Electronics,Headphones,8,3552,394.26
+ORD00056,2025-02-25,Customer_28,South,California,Office Supplies,Notebook,1,788,49.29
+ORD00057,2025-03-26,Customer_30,East,Florida,Electronics,Headphones,2,974,250.94
+ORD00058,2025-12-28,Customer_31,West,New York,Office Supplies,Paper,8,1456,378.51
+ORD00059,2025-11-08,Customer_18,West,Texas,Furniture,Table,9,4644,504.45
+ORD00060,2025-02-05,Customer_10,South,Florida,Furniture,Desk,6,3438,779.07
+ORD00061,2025-06-18,Customer_30,West,Texas,Electronics,Phone,7,3059,789.9
+ORD00062,2025-01-28,Customer_57,West,Florida,Furniture,Chair,10,7320,2091.22
+ORD00063,2025-09-24,Customer_48,South,Florida,Furniture,Desk,7,3143,371.61
+ORD00064,2025-06-22,Customer_44,West,California,Furniture,Cabinet,1,418,116.99
+ORD00065,2025-07-19,Customer_37,North,Texas,Office Supplies,Notebook,9,423,35.5
+ORD00066,2025-05-13,Customer_21,South,Florida,Furniture,Table,3,213,28.62
+ORD00067,2025-07-09,Customer_54,North,Florida,Furniture,Chair,5,3950,937.16
+ORD00068,2025-11-03,Customer_50,North,Texas,Electronics,Phone,6,1494,149.16
+ORD00069,2025-04-05,Customer_31,North,Illinois,Electronics,Phone,10,1760,292.61
+ORD00070,2025-10-20,Customer_48,North,California,Furniture,Table,6,1146,88.27
+ORD00071,2025-11-13,Customer_26,South,Texas,Electronics,Phone,5,3045,229.82
+ORD00072,2025-10-26,Customer_3,East,Illinois,Furniture,Cabinet,10,1430,307.99
+ORD00073,2025-06-01,Customer_55,West,Florida,Electronics,Laptop,9,6147,973.57
+ORD00074,2025-03-14,Customer_12,East,Illinois,Furniture,Cabinet,8,5952,989.33
+ORD00075,2025-06-28,Customer_16,North,New York,Office Supplies,Notebook,10,2940,326.24
+ORD00076,2025-11-13,Customer_22,North,Florida,Furniture,Table,10,6440,614.76
+ORD00077,2025-06-09,Customer_57,East,Illinois,Electronics,Laptop,6,1704,305.28
+ORD00078,2025-12-14,Customer_32,South,Florida,Electronics,Headphones,2,534,86.53
+ORD00079,2025-04-13,Customer_45,South,New York,Electronics,Monitor,2,642,108.06
+ORD00080,2025-12-18,Customer_22,East,Florida,Office Supplies,Pen,6,2730,345.77
+ORD00081,2025-04-11,Customer_8,South,California,Electronics,Phone,2,1516,355.73
+ORD00082,2025-09-20,Customer_19,North,California,Furniture,Table,10,7980,852.83
+ORD00083,2025-12-18,Customer_9,East,Texas,Electronics,Laptop,5,170,32.02
+ORD00084,2025-08-04,Customer_56,North,Illinois,Office Supplies,Pen,3,2019,337.88
+ORD00085,2025-01-09,Customer_56,West,Texas,Furniture,Chair,6,1248,187.42
+ORD00086,2025-11-02,Customer_10,South,Illinois,Electronics,Monitor,10,6640,473.4
+ORD00087,2025-07-20,Customer_39,South,Illinois,Electronics,Headphones,2,1182,192.23
+ORD00088,2025-07-10,Customer_37,North,Illinois,Furniture,Chair,5,3110,892.25
+ORD00089,2025-11-03,Customer_11,South,California,Electronics,Laptop,4,1160,103.39
+ORD00090,2025-10-16,Customer_19,North,California,Furniture,Table,8,5800,1315.09
+ORD00091,2025-11-08,Customer_60,East,Illinois,Office Supplies,Paper,8,736,115.03
+ORD00092,2025-03-09,Customer_53,South,Texas,Office Supplies,Printer,4,2732,249.93
+ORD00093,2025-10-10,Customer_29,North,Florida,Furniture,Table,10,7860,1767.98
+ORD00094,2025-08-15,Customer_6,North,Florida,Furniture,Table,9,5148,1034.38
+ORD00095,2025-11-27,Customer_56,North,New York,Electronics,Laptop,2,508,122.31
+ORD00096,2025-11-15,Customer_59,East,California,Electronics,Headphones,8,4408,919.93
+ORD00097,2025-06-14,Customer_22,East,Texas,Furniture,Desk,2,1002,132.72
+ORD00098,2025-11-13,Customer_53,North,Florida,Office Supplies,Printer,8,2520,324.15
+ORD00099,2025-09-27,Customer_1,West,Florida,Furniture,Chair,2,866,83.91
+ORD00100,2025-08-21,Customer_29,North,California,Furniture,Table,10,7940,1487.2
+ORD00101,2025-08-04,Customer_2,South,California,Furniture,Table,8,5880,1103.73
+ORD00102,2025-04-27,Customer_59,North,Florida,Office Supplies,Printer,7,805,170.6
+ORD00103,2025-05-17,Customer_46,East,Florida,Electronics,Headphones,8,6024,1777.45
+ORD00104,2025-03-13,Customer_13,South,Texas,Electronics,Monitor,8,4672,1136.08
+ORD00105,2025-05-27,Customer_1,East,New York,Furniture,Cabinet,6,3234,861.26
+ORD00106,2025-06-11,Customer_36,West,Florida,Furniture,Table,9,4635,1239.4
+ORD00107,2025-07-08,Customer_55,West,Texas,Office Supplies,Pen,4,2420,571.55
+ORD00108,2025-11-26,Customer_53,South,Florida,Office Supplies,Printer,7,2905,236.94
+ORD00109,2025-08-04,Customer_34,West,Texas,Office Supplies,Paper,6,732,111.63
+ORD00110,2025-08-26,Customer_17,East,Illinois,Office Supplies,Notebook,3,288,61.19
+ORD00111,2025-06-21,Customer_46,West,Illinois,Furniture,Chair,9,3681,752.27
+ORD00112,2025-12-03,Customer_28,North,Texas,Electronics,Headphones,5,1260,115.4
+ORD00113,2025-06-26,Customer_4,East,New York,Furniture,Table,1,67,10.56
+ORD00114,2025-10-22,Customer_51,South,California,Electronics,Phone,9,3969,276.81
+ORD00115,2025-04-16,Customer_59,South,California,Furniture,Cabinet,10,7190,1506.13
+ORD00116,2025-01-26,Customer_30,East,Illinois,Furniture,Desk,5,3510,240.31
+ORD00117,2025-11-14,Customer_45,East,Florida,Furniture,Table,10,3260,325.36
+ORD00118,2025-04-13,Customer_37,East,Illinois,Furniture,Table,8,1032,307.71
+ORD00119,2025-07-09,Customer_1,North,Illinois,Furniture,Cabinet,1,694,179.2
+ORD00120,2025-06-08,Customer_41,South,Illinois,Furniture,Table,4,2564,562.65
+ORD00121,2025-02-21,Customer_42,North,New York,Office Supplies,Notebook,3,1989,116.04
+ORD00122,2025-05-11,Customer_48,West,California,Furniture,Desk,3,336,27.9
+ORD00123,2025-09-09,Customer_54,South,New York,Office Supplies,Notebook,6,3378,985.86
+ORD00124,2025-08-03,Customer_10,South,Florida,Furniture,Table,6,822,59.66
+ORD00125,2025-09-04,Customer_30,East,New York,Furniture,Cabinet,1,290,74.13
+ORD00126,2025-04-16,Customer_2,East,Illinois,Furniture,Desk,2,1422,301.34
+ORD00127,2025-05-21,Customer_27,North,California,Office Supplies,Printer,8,5896,1689.59
+ORD00128,2025-02-08,Customer_57,South,Florida,Furniture,Cabinet,8,1104,157.6
+ORD00129,2025-10-24,Customer_47,South,Florida,Office Supplies,Printer,9,4041,1044.29
+ORD00130,2025-01-23,Customer_24,South,Florida,Office Supplies,Notebook,7,2142,616.12
+ORD00131,2025-06-18,Customer_58,East,Texas,Furniture,Cabinet,2,1444,171.79
+ORD00132,2025-11-07,Customer_42,North,Texas,Electronics,Monitor,8,904,100.25
+ORD00133,2025-02-27,Customer_49,South,Illinois,Electronics,Phone,10,2300,582.51
+ORD00134,2025-10-01,Customer_18,South,California,Electronics,Monitor,6,1026,256.12
+ORD00135,2025-01-12,Customer_51,South,Illinois,Electronics,Monitor,1,154,8.31
+ORD00136,2025-12-14,Customer_34,North,Texas,Furniture,Cabinet,1,149,24.15
+ORD00137,2025-02-15,Customer_33,South,Illinois,Furniture,Chair,9,5643,1308.11
+ORD00138,2025-08-21,Customer_2,North,Florida,Office Supplies,Notebook,9,2952,462.19
+ORD00139,2025-08-03,Customer_58,North,New York,Electronics,Phone,8,5992,397.99
+ORD00140,2025-10-18,Customer_46,East,Florida,Furniture,Table,10,6680,1091.7
+ORD00141,2025-12-04,Customer_55,South,Florida,Office Supplies,Notebook,7,847,230.4
+ORD00142,2025-07-14,Customer_47,North,New York,Furniture,Cabinet,6,2904,372.09
+ORD00143,2025-11-16,Customer_5,North,Texas,Furniture,Chair,6,1056,166.82
+ORD00144,2025-09-02,Customer_38,East,Texas,Office Supplies,Notebook,6,918,127.05
+ORD00145,2025-01-10,Customer_39,East,New York,Office Supplies,Printer,7,5306,1031.91
+ORD00146,2025-08-08,Customer_55,North,New York,Electronics,Monitor,3,2076,163.43
+ORD00147,2025-07-28,Customer_36,North,Illinois,Furniture,Table,10,2510,143.67
+ORD00148,2025-06-01,Customer_12,South,Illinois,Furniture,Cabinet,5,1835,123.67
+ORD00149,2025-12-17,Customer_14,West,Florida,Office Supplies,Notebook,1,113,15.28
+ORD00150,2025-06-25,Customer_37,North,Texas,Furniture,Desk,5,3790,338.65
+ORD00151,2025-02-09,Customer_29,West,Florida,Office Supplies,Notebook,1,710,109.02
+ORD00152,2025-06-14,Customer_8,East,Illinois,Electronics,Headphones,9,1224,222.44
+ORD00153,2025-07-20,Customer_4,North,California,Furniture,Table,1,245,70.15
+ORD00154,2025-06-04,Customer_1,West,Florida,Electronics,Phone,5,1580,130.03
+ORD00155,2025-09-27,Customer_43,East,Texas,Office Supplies,Notebook,4,2128,564.86
+ORD00156,2025-08-03,Customer_56,East,Illinois,Electronics,Headphones,7,273,52.78
+ORD00157,2025-02-13,Customer_2,East,California,Office Supplies,Notebook,7,2212,570.71
+ORD00158,2025-02-08,Customer_28,West,Illinois,Furniture,Chair,2,934,139.11
+ORD00159,2025-06-25,Customer_11,North,Illinois,Furniture,Chair,6,1476,269.59
+ORD00160,2025-12-27,Customer_42,South,California,Electronics,Laptop,6,2274,196.95
+ORD00161,2025-03-25,Customer_49,North,California,Electronics,Headphones,3,1908,316.71
+ORD00162,2025-11-19,Customer_42,East,New York,Office Supplies,Paper,10,4790,766.12
+ORD00163,2025-05-26,Customer_18,North,New York,Furniture,Chair,8,5328,679.86
+ORD00164,2025-06-27,Customer_19,North,Texas,Furniture,Cabinet,1,78,12.92
+ORD00165,2025-10-21,Customer_13,East,Illinois,Office Supplies,Notebook,1,480,84.16
+ORD00166,2025-06-23,Customer_6,South,Texas,Electronics,Phone,8,1000,226.91
+ORD00167,2025-10-06,Customer_24,East,New York,Furniture,Cabinet,9,4995,760.2
+ORD00168,2025-11-21,Customer_22,North,New York,Furniture,Chair,10,730,138.33
+ORD00169,2025-12-28,Customer_43,South,New York,Furniture,Chair,5,1390,272.0
+ORD00170,2025-11-23,Customer_43,West,California,Electronics,Laptop,6,2022,257.59
+ORD00171,2025-11-23,Customer_54,North,Florida,Furniture,Table,6,900,49.1
+ORD00172,2025-06-25,Customer_32,South,California,Furniture,Desk,3,717,63.62
+ORD00173,2025-09-27,Customer_48,North,New York,Furniture,Desk,2,1078,214.86
+ORD00174,2025-12-25,Customer_40,South,Florida,Electronics,Laptop,3,615,93.92
+ORD00175,2025-10-10,Customer_49,West,California,Office Supplies,Paper,4,1896,241.49
+ORD00176,2025-11-19,Customer_29,West,New York,Furniture,Cabinet,4,1584,278.35
+ORD00177,2025-10-05,Customer_56,East,Texas,Furniture,Cabinet,3,672,180.45
+ORD00178,2025-09-28,Customer_8,East,Texas,Office Supplies,Paper,2,1496,176.82
+ORD00179,2025-02-08,Customer_53,West,New York,Office Supplies,Printer,3,1401,215.37
+ORD00180,2025-04-13,Customer_6,East,California,Furniture,Chair,9,3618,469.15
+ORD00181,2025-03-02,Customer_19,West,California,Electronics,Headphones,6,1014,164.42
+ORD00182,2025-05-07,Customer_54,South,Illinois,Electronics,Headphones,2,78,6.07
+ORD00183,2025-02-02,Customer_16,West,Illinois,Furniture,Cabinet,4,1312,86.2
+ORD00184,2025-01-21,Customer_33,South,California,Furniture,Table,10,5680,893.52
+ORD00185,2025-10-14,Customer_12,North,Illinois,Office Supplies,Pen,6,1596,106.8
+ORD00186,2025-09-18,Customer_2,West,Florida,Office Supplies,Printer,9,4851,1013.46
+ORD00187,2025-01-12,Customer_51,North,New York,Furniture,Desk,5,3925,915.45
+ORD00188,2025-12-25,Customer_22,South,Texas,Office Supplies,Pen,2,1230,229.4
+ORD00189,2025-08-23,Customer_31,South,California,Office Supplies,Printer,3,2163,495.35
+ORD00190,2025-04-02,Customer_51,South,Texas,Furniture,Table,1,320,90.67
+ORD00191,2025-08-09,Customer_3,South,New York,Office Supplies,Pen,7,4032,1070.64
+ORD00192,2025-02-26,Customer_24,West,Florida,Electronics,Headphones,6,1794,490.94
+ORD00193,2025-08-23,Customer_32,East,Illinois,Furniture,Table,6,1266,316.86
+ORD00194,2025-07-20,Customer_53,South,Illinois,Office Supplies,Pen,7,700,91.21
+ORD00195,2025-05-10,Customer_29,West,California,Electronics,Headphones,6,4176,575.82
+ORD00196,2025-07-09,Customer_41,North,Texas,Electronics,Headphones,6,3894,548.38
+ORD00197,2025-03-28,Customer_39,West,Texas,Office Supplies,Paper,3,153,10.22
+ORD00198,2025-07-19,Customer_3,South,Florida,Office Supplies,Pen,6,2340,334.63
+ORD00199,2025-09-12,Customer_26,East,New York,Electronics,Phone,10,1600,464.21
+ORD00200,2025-09-13,Customer_59,North,New York,Electronics,Monitor,3,1593,360.03
+ORD00201,2025-12-16,Customer_13,North,California,Electronics,Laptop,10,3120,508.59
+ORD00202,2025-11-28,Customer_21,East,Texas,Office Supplies,Pen,8,872,237.91
+ORD00203,2025-09-08,Customer_8,South,California,Electronics,Phone,3,1170,289.68
+ORD00204,2025-10-12,Customer_30,South,Illinois,Electronics,Laptop,6,3522,233.99
+ORD00205,2025-07-25,Customer_27,North,California,Furniture,Table,8,4464,940.05
+ORD00206,2025-09-12,Customer_9,South,California,Furniture,Cabinet,8,5728,1006.5
+ORD00207,2025-03-10,Customer_11,South,New York,Electronics,Phone,2,1100,150.16
+ORD00208,2025-05-07,Customer_41,East,California,Office Supplies,Pen,5,500,101.8
+ORD00209,2025-03-19,Customer_38,South,California,Electronics,Monitor,9,6084,1585.69
+ORD00210,2025-02-02,Customer_42,East,California,Office Supplies,Notebook,1,49,10.02
+ORD00211,2025-09-10,Customer_42,East,Florida,Electronics,Phone,8,5296,1330.21
+ORD00212,2025-08-03,Customer_45,North,California,Office Supplies,Notebook,7,2268,349.06
+ORD00213,2025-10-05,Customer_21,East,New York,Furniture,Cabinet,4,1472,121.72
+ORD00214,2025-02-11,Customer_16,West,Texas,Furniture,Table,9,5355,869.65
+ORD00215,2025-05-13,Customer_56,West,California,Electronics,Phone,2,142,35.98
+ORD00216,2025-03-16,Customer_33,West,Florida,Office Supplies,Pen,6,1284,223.86
+ORD00217,2025-08-08,Customer_14,East,Texas,Electronics,Laptop,7,3759,452.35
+ORD00218,2025-09-01,Customer_55,North,Florida,Office Supplies,Paper,8,2496,675.45
+ORD00219,2025-06-02,Customer_26,North,Illinois,Office Supplies,Paper,6,2592,364.52
+ORD00220,2025-09-15,Customer_49,East,Illinois,Furniture,Chair,2,830,68.2
+ORD00221,2025-06-18,Customer_24,South,California,Electronics,Headphones,7,2814,492.5
+ORD00222,2025-12-11,Customer_52,West,Illinois,Electronics,Headphones,1,160,13.96
+ORD00223,2025-10-11,Customer_11,West,Illinois,Office Supplies,Pen,3,1065,211.33
+ORD00224,2025-08-23,Customer_37,East,Florida,Office Supplies,Printer,9,5085,722.52
+ORD00225,2025-10-10,Customer_51,North,Illinois,Office Supplies,Notebook,2,892,103.81
+ORD00226,2025-04-24,Customer_4,West,California,Office Supplies,Notebook,10,6110,531.23
+ORD00227,2025-10-23,Customer_8,South,Texas,Office Supplies,Notebook,4,208,26.71
+ORD00228,2025-04-14,Customer_33,West,Texas,Electronics,Phone,7,5089,914.34
+ORD00229,2025-08-17,Customer_25,East,California,Office Supplies,Notebook,6,4188,1164.39
+ORD00230,2025-11-25,Customer_56,East,Illinois,Furniture,Cabinet,9,3438,337.15
+ORD00231,2025-05-08,Customer_20,East,California,Electronics,Headphones,5,2955,381.96
+ORD00232,2025-05-10,Customer_8,West,Florida,Furniture,Table,9,6822,1969.19
+ORD00233,2025-05-23,Customer_6,East,Florida,Electronics,Monitor,5,315,74.6
+ORD00234,2025-05-18,Customer_45,East,California,Electronics,Laptop,4,2284,465.75
+ORD00235,2025-01-22,Customer_58,South,California,Office Supplies,Printer,4,1072,80.45
+ORD00236,2025-11-25,Customer_9,North,Illinois,Furniture,Desk,8,976,148.09
+ORD00237,2025-04-25,Customer_19,East,New York,Furniture,Chair,8,5488,1520.09
+ORD00238,2025-09-24,Customer_47,North,California,Electronics,Headphones,10,2570,695.34
+ORD00239,2025-08-06,Customer_60,East,Texas,Electronics,Laptop,1,426,53.08
+ORD00240,2025-05-15,Customer_42,West,California,Office Supplies,Notebook,2,726,85.82
+ORD00241,2025-12-15,Customer_42,East,California,Electronics,Laptop,6,1116,261.32
+ORD00242,2025-04-06,Customer_40,West,Florida,Furniture,Table,10,7100,508.96
+ORD00243,2025-03-16,Customer_21,South,Texas,Office Supplies,Pen,2,418,60.98
+ORD00244,2025-05-19,Customer_47,North,New York,Furniture,Table,5,1785,398.4
+ORD00245,2025-05-06,Customer_26,East,Texas,Electronics,Monitor,2,992,140.75
+ORD00246,2025-08-05,Customer_30,East,Florida,Electronics,Headphones,4,624,149.35
+ORD00247,2025-04-22,Customer_49,North,Illinois,Office Supplies,Notebook,4,3200,582.54
+ORD00248,2025-02-02,Customer_54,South,Illinois,Furniture,Desk,2,1194,108.81
+ORD00249,2025-11-07,Customer_46,West,Texas,Office Supplies,Notebook,8,1112,280.42
+ORD00250,2025-07-15,Customer_37,North,Illinois,Furniture,Cabinet,3,1635,356.74
+ORD00251,2025-05-27,Customer_1,South,Illinois,Furniture,Chair,1,425,26.06
+ORD00252,2025-01-03,Customer_60,West,Texas,Furniture,Table,2,1148,174.74
+ORD00253,2025-07-15,Customer_56,West,Florida,Electronics,Laptop,7,2821,622.55
+ORD00254,2025-11-28,Customer_23,North,California,Office Supplies,Notebook,9,1404,255.82
+ORD00255,2025-01-10,Customer_30,West,Illinois,Office Supplies,Notebook,4,92,23.54
+ORD00256,2025-03-09,Customer_13,North,Texas,Electronics,Headphones,8,2992,609.56
+ORD00257,2025-02-04,Customer_39,North,Florida,Electronics,Laptop,4,924,102.73
+ORD00258,2025-04-18,Customer_14,North,California,Electronics,Monitor,7,3283,356.34
+ORD00259,2025-10-20,Customer_50,East,California,Office Supplies,Pen,10,3460,930.96
+ORD00260,2025-07-10,Customer_18,North,Illinois,Office Supplies,Paper,9,2214,457.19
+ORD00261,2025-01-12,Customer_42,West,Illinois,Furniture,Table,9,4743,1062.8
+ORD00262,2025-07-06,Customer_49,West,California,Furniture,Desk,3,981,122.81
+ORD00263,2025-01-18,Customer_27,West,Illinois,Office Supplies,Paper,3,1482,218.01
+ORD00264,2025-11-03,Customer_60,West,New York,Furniture,Chair,4,1432,263.36
+ORD00265,2025-07-22,Customer_39,North,Texas,Electronics,Phone,1,294,73.84
+ORD00266,2025-08-07,Customer_56,East,New York,Office Supplies,Printer,9,2178,224.23
+ORD00267,2025-08-08,Customer_45,South,Florida,Electronics,Phone,2,1568,294.82
+ORD00268,2025-09-21,Customer_23,East,New York,Furniture,Table,7,3479,619.97
+ORD00269,2025-12-16,Customer_49,East,California,Furniture,Table,8,960,123.1
+ORD00270,2025-12-05,Customer_2,East,Illinois,Electronics,Headphones,10,2460,304.54
+ORD00271,2025-07-19,Customer_54,South,Florida,Electronics,Monitor,6,1530,174.93
+ORD00272,2025-03-24,Customer_51,East,California,Furniture,Desk,8,3928,903.75
+ORD00273,2025-11-02,Customer_34,North,Texas,Furniture,Chair,3,1725,415.87
+ORD00274,2025-04-03,Customer_46,South,Texas,Furniture,Desk,3,1995,351.98
+ORD00275,2025-11-22,Customer_60,West,Florida,Furniture,Chair,1,652,33.68
+ORD00276,2025-01-17,Customer_47,East,Illinois,Office Supplies,Pen,7,224,12.16
+ORD00277,2025-02-04,Customer_34,South,California,Office Supplies,Paper,7,1421,291.23
+ORD00278,2025-07-03,Customer_24,West,Florida,Furniture,Desk,6,1758,523.11
+ORD00279,2025-02-21,Customer_55,North,Texas,Electronics,Headphones,5,3600,521.34
+ORD00280,2025-11-01,Customer_45,South,Texas,Office Supplies,Notebook,8,616,160.98
+ORD00281,2025-02-17,Customer_59,North,California,Office Supplies,Paper,6,3594,989.49
+ORD00282,2025-05-02,Customer_60,North,New York,Office Supplies,Printer,10,5060,479.88
+ORD00283,2025-10-05,Customer_49,West,Texas,Furniture,Table,1,232,21.02
+ORD00284,2025-11-18,Customer_22,West,California,Electronics,Laptop,10,4180,732.33
+ORD00285,2025-07-08,Customer_54,North,New York,Furniture,Cabinet,1,120,35.07
+ORD00286,2025-05-26,Customer_29,West,California,Furniture,Table,1,669,125.95
+ORD00287,2025-11-19,Customer_43,West,Texas,Furniture,Table,7,1470,366.79
+ORD00288,2025-05-05,Customer_25,South,Florida,Office Supplies,Pen,2,208,29.16
+ORD00289,2025-08-12,Customer_49,East,Texas,Electronics,Phone,1,335,24.06
+ORD00290,2025-09-17,Customer_27,North,Texas,Furniture,Chair,8,4720,653.62
+ORD00291,2025-06-28,Customer_25,North,New York,Electronics,Headphones,10,6320,928.72
+ORD00292,2025-10-17,Customer_11,West,California,Electronics,Phone,9,2412,282.76
+ORD00293,2025-02-06,Customer_28,East,Florida,Furniture,Table,8,1352,231.27
+ORD00294,2025-04-24,Customer_41,West,Illinois,Electronics,Phone,6,1662,273.34
+ORD00295,2025-07-11,Customer_54,West,New York,Electronics,Headphones,5,130,17.38
+ORD00296,2025-05-11,Customer_39,South,Florida,Office Supplies,Pen,10,1590,150.11
+ORD00297,2025-12-23,Customer_41,West,Illinois,Furniture,Desk,6,1908,250.85
+ORD00298,2025-02-19,Customer_13,South,Illinois,Furniture,Chair,7,2751,792.98
+ORD00299,2025-05-27,Customer_45,North,Florida,Furniture,Cabinet,4,1872,158.74
+ORD00300,2025-11-05,Customer_46,West,Florida,Furniture,Chair,4,1112,180.44
+ORD00301,2025-07-18,Customer_33,West,Illinois,Office Supplies,Printer,8,4928,1220.57
+ORD00302,2025-11-03,Customer_7,South,New York,Furniture,Desk,9,5652,1196.81
+ORD00303,2025-11-21,Customer_26,East,Florida,Electronics,Laptop,10,6800,357.93
+ORD00304,2025-12-17,Customer_36,South,Florida,Furniture,Table,4,2168,320.39
+ORD00305,2025-09-05,Customer_23,North,Florida,Office Supplies,Printer,10,7270,900.45
+ORD00306,2025-03-12,Customer_20,East,Florida,Electronics,Phone,2,1534,276.55
+ORD00307,2025-08-24,Customer_45,West,New York,Furniture,Chair,8,952,119.06
+ORD00308,2025-06-21,Customer_7,South,California,Office Supplies,Paper,2,86,16.17
+ORD00309,2025-08-08,Customer_52,West,California,Furniture,Desk,9,4104,862.33
+ORD00310,2025-12-20,Customer_57,South,Florida,Furniture,Cabinet,7,343,50.49
+ORD00311,2025-05-25,Customer_46,North,Illinois,Office Supplies,Printer,4,920,229.89
+ORD00312,2025-06-07,Customer_30,North,New York,Office Supplies,Notebook,3,1182,215.04
+ORD00313,2025-07-20,Customer_26,North,New York,Office Supplies,Pen,6,3786,989.58
+ORD00314,2025-12-26,Customer_20,North,California,Office Supplies,Pen,3,2127,169.02
+ORD00315,2025-06-23,Customer_10,West,Florida,Furniture,Desk,2,414,80.19
+ORD00316,2025-11-18,Customer_45,South,Illinois,Furniture,Desk,3,1554,267.93
+ORD00317,2025-08-20,Customer_4,East,Texas,Electronics,Headphones,3,1026,86.32
+ORD00318,2025-11-16,Customer_27,West,Florida,Furniture,Cabinet,9,4833,832.12
+ORD00319,2025-04-10,Customer_3,East,California,Electronics,Monitor,10,510,46.95
+ORD00320,2025-08-18,Customer_33,North,Illinois,Furniture,Chair,10,7800,912.38
+ORD00321,2025-01-25,Customer_47,West,Illinois,Office Supplies,Paper,6,3450,1026.18
+ORD00322,2025-01-15,Customer_17,East,Texas,Electronics,Headphones,4,1296,345.15
+ORD00323,2025-12-19,Customer_45,East,Illinois,Electronics,Headphones,4,936,85.64
+ORD00324,2025-01-19,Customer_23,East,Illinois,Electronics,Phone,4,924,120.96
+ORD00325,2025-10-09,Customer_55,North,California,Office Supplies,Notebook,5,1580,441.91
+ORD00326,2025-03-08,Customer_10,East,California,Furniture,Cabinet,3,2214,381.62
+ORD00327,2025-07-13,Customer_29,North,Texas,Office Supplies,Notebook,5,3310,592.17
+ORD00328,2025-08-11,Customer_38,North,Texas,Furniture,Cabinet,6,2910,607.35
+ORD00329,2025-09-13,Customer_14,West,California,Office Supplies,Notebook,6,504,59.04
+ORD00330,2025-10-05,Customer_37,West,New York,Furniture,Chair,6,3480,213.97
+ORD00331,2025-02-28,Customer_11,West,Florida,Office Supplies,Printer,8,288,85.81
+ORD00332,2025-03-21,Customer_20,South,New York,Furniture,Chair,4,2900,619.58
+ORD00333,2025-11-21,Customer_11,North,Florida,Furniture,Table,2,800,185.2
+ORD00334,2025-02-23,Customer_7,North,California,Electronics,Headphones,7,4837,336.1
+ORD00335,2025-11-15,Customer_1,North,New York,Office Supplies,Printer,4,2204,654.67
+ORD00336,2025-02-08,Customer_25,North,Texas,Furniture,Chair,3,1527,195.97
+ORD00337,2025-03-21,Customer_44,South,Texas,Furniture,Chair,3,1233,249.78
+ORD00338,2025-12-07,Customer_41,South,Florida,Electronics,Headphones,8,3032,803.45
+ORD00339,2025-02-19,Customer_47,West,New York,Electronics,Headphones,2,326,41.93
+ORD00340,2025-11-03,Customer_16,East,Texas,Electronics,Monitor,4,1212,122.85
+ORD00341,2025-12-13,Customer_19,North,California,Office Supplies,Notebook,9,1917,280.79
+ORD00342,2025-10-03,Customer_34,North,New York,Electronics,Monitor,8,5384,446.85
+ORD00343,2025-09-22,Customer_12,West,Texas,Office Supplies,Printer,7,2758,542.89
+ORD00344,2025-01-02,Customer_51,West,Illinois,Electronics,Monitor,5,1200,248.57
+ORD00345,2025-12-13,Customer_6,South,New York,Office Supplies,Printer,7,3171,404.23
+ORD00346,2025-09-11,Customer_26,North,New York,Office Supplies,Notebook,4,716,166.46
+ORD00347,2025-02-14,Customer_8,West,Illinois,Electronics,Laptop,1,270,34.38
+ORD00348,2025-01-23,Customer_9,North,California,Office Supplies,Notebook,3,426,122.8
+ORD00349,2025-05-06,Customer_24,South,New York,Office Supplies,Printer,9,6822,1656.77
+ORD00350,2025-05-17,Customer_5,East,Illinois,Electronics,Laptop,6,2754,479.3
+ORD00351,2025-08-28,Customer_37,South,New York,Office Supplies,Paper,6,456,51.88
+ORD00352,2025-12-04,Customer_15,North,Texas,Electronics,Laptop,10,7100,789.08
+ORD00353,2025-03-06,Customer_60,North,Illinois,Furniture,Cabinet,6,2472,262.35
+ORD00354,2025-06-09,Customer_53,North,Illinois,Electronics,Monitor,7,5299,423.13
+ORD00355,2025-04-26,Customer_34,North,Florida,Office Supplies,Printer,1,203,54.66
+ORD00356,2025-02-18,Customer_30,North,New York,Furniture,Desk,5,1775,218.15
+ORD00357,2025-08-12,Customer_38,West,California,Furniture,Desk,10,2680,234.88
+ORD00358,2025-09-12,Customer_41,North,New York,Furniture,Chair,1,258,61.85
+ORD00359,2025-04-17,Customer_16,West,Florida,Furniture,Chair,5,630,184.68
+ORD00360,2025-01-08,Customer_58,West,New York,Electronics,Headphones,5,575,168.84
+ORD00361,2025-09-05,Customer_41,West,Texas,Electronics,Laptop,10,1170,185.73
+ORD00362,2025-05-28,Customer_21,West,New York,Electronics,Monitor,4,1272,207.58
+ORD00363,2025-03-25,Customer_50,North,California,Electronics,Laptop,2,454,41.36
+ORD00364,2025-02-18,Customer_23,South,Florida,Furniture,Table,6,2616,433.83
+ORD00365,2025-11-10,Customer_53,North,California,Electronics,Monitor,2,362,31.52
+ORD00366,2025-07-17,Customer_4,East,New York,Office Supplies,Paper,4,1536,88.74
+ORD00367,2025-12-18,Customer_16,North,Florida,Furniture,Chair,8,4712,1182.59
+ORD00368,2025-01-27,Customer_50,South,California,Electronics,Phone,2,64,16.38
+ORD00369,2025-10-09,Customer_59,North,Texas,Furniture,Chair,2,1232,122.51
+ORD00370,2025-02-28,Customer_54,East,Texas,Office Supplies,Printer,8,1208,344.97
+ORD00371,2025-07-27,Customer_47,West,Florida,Electronics,Laptop,3,1821,265.29
+ORD00372,2025-04-06,Customer_18,East,Florida,Furniture,Desk,3,1146,67.23
+ORD00373,2025-11-10,Customer_32,West,Illinois,Office Supplies,Notebook,10,2710,176.81
+ORD00374,2025-07-07,Customer_42,South,Illinois,Furniture,Chair,7,1120,333.03
+ORD00375,2025-09-26,Customer_32,East,Illinois,Office Supplies,Pen,6,3066,450.99
+ORD00376,2025-10-08,Customer_2,East,Texas,Electronics,Headphones,1,346,63.1
+ORD00377,2025-02-08,Customer_43,South,New York,Office Supplies,Printer,4,732,176.42
+ORD00378,2025-06-27,Customer_55,South,California,Electronics,Phone,10,4170,826.2
+ORD00379,2025-01-23,Customer_45,East,Illinois,Office Supplies,Paper,6,3750,715.41
+ORD00380,2025-05-06,Customer_32,North,Texas,Electronics,Laptop,8,4600,497.52
+ORD00381,2025-08-01,Customer_22,South,California,Electronics,Monitor,1,559,128.14
+ORD00382,2025-03-19,Customer_46,South,Texas,Furniture,Table,1,42,12.19
+ORD00383,2025-02-11,Customer_20,East,California,Furniture,Desk,7,4340,1011.6
+ORD00384,2025-06-06,Customer_46,East,California,Furniture,Desk,8,5472,791.23
+ORD00385,2025-03-24,Customer_1,West,Illinois,Office Supplies,Printer,5,750,71.64
+ORD00386,2025-11-19,Customer_7,West,California,Furniture,Table,10,2460,581.39
+ORD00387,2025-03-21,Customer_57,North,New York,Electronics,Headphones,6,2082,110.03
+ORD00388,2025-02-12,Customer_17,North,Texas,Electronics,Laptop,4,2916,427.15
+ORD00389,2025-07-16,Customer_57,West,New York,Office Supplies,Notebook,7,1330,100.22
+ORD00390,2025-11-08,Customer_11,West,Texas,Furniture,Chair,10,6860,848.77
+ORD00391,2025-02-11,Customer_11,West,California,Furniture,Chair,5,635,118.59
+ORD00392,2025-10-16,Customer_46,North,Florida,Electronics,Phone,6,3768,760.49
+ORD00393,2025-02-11,Customer_14,South,Florida,Furniture,Table,3,222,47.76
+ORD00394,2025-01-13,Customer_37,West,California,Furniture,Chair,4,472,66.18
+ORD00395,2025-11-21,Customer_39,West,California,Furniture,Chair,2,642,36.23
+ORD00396,2025-08-28,Customer_8,East,Florida,Electronics,Headphones,5,515,88.72
+ORD00397,2025-11-18,Customer_25,South,New York,Office Supplies,Notebook,5,565,80.43
+ORD00398,2025-08-15,Customer_17,South,New York,Furniture,Chair,1,289,25.37
+ORD00399,2025-11-12,Customer_52,West,Illinois,Office Supplies,Paper,2,214,40.32
+ORD00400,2025-09-22,Customer_56,West,Illinois,Furniture,Desk,9,4032,681.67
+ORD00401,2025-01-17,Customer_37,South,Texas,Electronics,Headphones,7,5257,490.06
+ORD00402,2025-03-02,Customer_28,North,Florida,Electronics,Phone,4,868,259.81
+ORD00403,2025-05-11,Customer_59,North,Texas,Office Supplies,Notebook,3,1887,356.81
+ORD00404,2025-09-15,Customer_59,North,Illinois,Office Supplies,Notebook,6,1812,141.57
+ORD00405,2025-10-19,Customer_49,North,Texas,Electronics,Laptop,3,1800,443.59
+ORD00406,2025-05-13,Customer_42,West,Illinois,Office Supplies,Notebook,6,2640,156.73
+ORD00407,2025-10-20,Customer_44,West,Texas,Furniture,Cabinet,7,1169,318.43
+ORD00408,2025-12-16,Customer_59,East,New York,Furniture,Chair,4,280,37.65
+ORD00409,2025-08-28,Customer_45,North,California,Furniture,Desk,5,1535,192.06
+ORD00410,2025-05-24,Customer_27,North,California,Office Supplies,Notebook,8,2784,286.33
+ORD00411,2025-09-28,Customer_24,North,Illinois,Furniture,Desk,8,6376,423.39
+ORD00412,2025-03-25,Customer_55,North,California,Office Supplies,Paper,9,3897,1047.49
+ORD00413,2025-01-15,Customer_4,East,California,Electronics,Monitor,1,275,39.07
+ORD00414,2025-11-04,Customer_44,North,California,Furniture,Table,9,3834,660.2
+ORD00415,2025-10-18,Customer_23,East,California,Furniture,Table,3,1515,359.42
+ORD00416,2025-01-13,Customer_4,South,Illinois,Office Supplies,Paper,2,622,164.38
+ORD00417,2025-04-09,Customer_42,West,Illinois,Office Supplies,Printer,4,2852,759.08
+ORD00418,2025-03-21,Customer_12,North,California,Office Supplies,Pen,1,505,102.05
+ORD00419,2025-07-28,Customer_23,West,New York,Furniture,Desk,5,2265,377.52
+ORD00420,2025-07-19,Customer_7,North,Illinois,Office Supplies,Pen,9,5922,1127.34
+ORD00421,2025-05-22,Customer_7,West,Texas,Office Supplies,Pen,10,3090,918.01
+ORD00422,2025-05-21,Customer_46,East,California,Office Supplies,Paper,6,1818,326.01
+ORD00423,2025-07-22,Customer_21,South,Texas,Electronics,Headphones,1,634,189.8
+ORD00424,2025-07-24,Customer_3,South,New York,Furniture,Desk,7,3038,673.16
+ORD00425,2025-06-17,Customer_20,South,Illinois,Office Supplies,Paper,8,5656,698.21
+ORD00426,2025-05-24,Customer_52,South,New York,Furniture,Chair,3,2334,246.38
+ORD00427,2025-06-12,Customer_17,East,Florida,Electronics,Laptop,5,2250,377.18
+ORD00428,2025-10-03,Customer_31,South,Illinois,Office Supplies,Printer,10,6140,1638.61
+ORD00429,2025-07-02,Customer_56,South,California,Furniture,Desk,9,2925,396.83
+ORD00430,2025-06-28,Customer_46,South,Texas,Office Supplies,Notebook,8,1328,176.83
+ORD00431,2025-01-01,Customer_29,East,California,Electronics,Phone,6,4014,779.0
+ORD00432,2025-03-20,Customer_28,West,Florida,Electronics,Headphones,8,880,256.37
+ORD00433,2025-09-07,Customer_47,East,Texas,Furniture,Table,1,58,13.87
+ORD00434,2025-11-01,Customer_41,South,California,Office Supplies,Pen,4,152,19.46
+ORD00435,2025-10-10,Customer_11,North,Texas,Electronics,Monitor,7,3745,1075.25
+ORD00436,2025-09-11,Customer_28,South,New York,Furniture,Cabinet,9,5670,792.74
+ORD00437,2025-01-08,Customer_15,South,California,Electronics,Laptop,3,1299,256.45
+ORD00438,2025-12-21,Customer_51,North,Florida,Electronics,Monitor,2,790,191.82
+ORD00439,2025-01-22,Customer_7,North,Texas,Office Supplies,Printer,1,628,96.83
+ORD00440,2025-05-16,Customer_45,South,California,Furniture,Chair,2,1160,145.32
+ORD00441,2025-09-09,Customer_40,South,Florida,Office Supplies,Printer,2,1396,248.34
+ORD00442,2025-02-26,Customer_7,West,California,Office Supplies,Paper,2,618,151.09
+ORD00443,2025-12-14,Customer_19,South,Texas,Office Supplies,Notebook,4,1544,428.6
+ORD00444,2025-04-01,Customer_1,North,Texas,Office Supplies,Notebook,8,2864,249.99
+ORD00445,2025-12-24,Customer_7,East,California,Electronics,Headphones,9,864,256.75
+ORD00446,2025-01-04,Customer_53,South,Texas,Furniture,Table,5,2475,346.63
+ORD00447,2025-12-04,Customer_7,North,Texas,Office Supplies,Paper,6,2736,590.53
+ORD00448,2025-08-20,Customer_18,North,New York,Electronics,Monitor,6,2316,221.68
+ORD00449,2025-05-27,Customer_25,West,Florida,Furniture,Desk,7,3409,266.8
+ORD00450,2025-02-14,Customer_59,West,Illinois,Office Supplies,Notebook,1,183,17.44
+ORD00451,2025-01-28,Customer_44,South,Florida,Furniture,Cabinet,6,3876,303.24
+ORD00452,2025-02-09,Customer_42,East,Texas,Furniture,Desk,8,536,157.84
+ORD00453,2025-09-23,Customer_45,North,Florida,Office Supplies,Paper,6,3306,563.61
+ORD00454,2025-09-20,Customer_4,North,California,Office Supplies,Notebook,7,1204,316.61
+ORD00455,2025-08-11,Customer_16,East,New York,Electronics,Laptop,2,1578,278.88
+ORD00456,2025-04-03,Customer_30,West,Illinois,Office Supplies,Notebook,7,3024,217.74
+ORD00457,2025-02-16,Customer_48,North,Texas,Furniture,Cabinet,8,2744,420.06
+ORD00458,2025-02-26,Customer_39,East,Illinois,Office Supplies,Paper,9,180,38.46
+ORD00459,2025-01-27,Customer_15,West,New York,Furniture,Cabinet,6,2352,538.99
+ORD00460,2025-02-25,Customer_43,South,Texas,Furniture,Table,8,1088,151.0
+ORD00461,2025-09-12,Customer_45,North,Texas,Office Supplies,Paper,5,2900,502.01
+ORD00462,2025-05-20,Customer_13,South,Texas,Office Supplies,Notebook,7,903,93.82
+ORD00463,2025-07-02,Customer_60,North,Florida,Electronics,Headphones,6,780,167.4
+ORD00464,2025-01-17,Customer_48,North,Illinois,Office Supplies,Notebook,3,1590,412.93
+ORD00465,2025-12-19,Customer_12,South,Texas,Furniture,Cabinet,9,1809,387.81
+ORD00466,2025-07-14,Customer_39,South,New York,Office Supplies,Notebook,6,3216,935.53
+ORD00467,2025-03-14,Customer_39,East,Illinois,Furniture,Table,8,1248,284.5
+ORD00468,2025-04-20,Customer_46,East,New York,Office Supplies,Paper,4,900,265.8
+ORD00469,2025-09-23,Customer_41,East,Texas,Office Supplies,Pen,3,1605,305.86
+ORD00470,2025-12-14,Customer_44,East,Florida,Office Supplies,Printer,10,7030,1270.2
+ORD00471,2025-01-22,Customer_4,South,New York,Electronics,Phone,7,1176,347.96
+ORD00472,2025-01-23,Customer_51,East,California,Office Supplies,Printer,5,845,118.02
+ORD00473,2025-11-24,Customer_36,South,Illinois,Furniture,Cabinet,2,1300,142.22
+ORD00474,2025-11-02,Customer_60,West,Florida,Office Supplies,Notebook,5,3645,1054.04
+ORD00475,2025-01-01,Customer_48,East,California,Office Supplies,Notebook,6,3510,903.81
+ORD00476,2025-10-18,Customer_48,South,California,Office Supplies,Pen,6,4758,771.77
+ORD00477,2025-03-24,Customer_33,North,Florida,Office Supplies,Printer,2,422,66.31
+ORD00478,2025-03-19,Customer_55,East,Texas,Office Supplies,Pen,5,765,127.44
+ORD00479,2025-06-20,Customer_4,East,Florida,Electronics,Monitor,1,177,12.07
+ORD00480,2025-04-06,Customer_34,North,Illinois,Office Supplies,Paper,6,3348,515.53
+ORD00481,2025-06-08,Customer_57,South,New York,Office Supplies,Pen,7,798,111.88
+ORD00482,2025-08-18,Customer_53,North,Texas,Electronics,Monitor,10,5630,908.78
+ORD00483,2025-04-02,Customer_44,East,Florida,Office Supplies,Printer,10,6560,960.84
+ORD00484,2025-09-27,Customer_50,East,Illinois,Office Supplies,Notebook,5,225,38.63
+ORD00485,2025-09-03,Customer_7,South,Illinois,Furniture,Chair,4,1392,287.77
+ORD00486,2025-07-27,Customer_7,South,Illinois,Electronics,Headphones,4,2884,610.37
+ORD00487,2025-08-23,Customer_22,North,Texas,Electronics,Laptop,3,132,8.39
+ORD00488,2025-10-27,Customer_15,East,Florida,Furniture,Cabinet,9,828,134.78
+ORD00489,2025-01-13,Customer_44,North,Illinois,Furniture,Chair,7,2401,505.06
+ORD00490,2025-12-19,Customer_3,North,New York,Office Supplies,Printer,2,1588,194.47
+ORD00491,2025-02-10,Customer_49,West,Florida,Office Supplies,Notebook,5,3205,818.98
+ORD00492,2025-09-08,Customer_9,West,Illinois,Electronics,Monitor,8,1440,417.65
+ORD00493,2025-12-21,Customer_24,North,Illinois,Electronics,Phone,5,3565,288.08
+ORD00494,2025-07-18,Customer_36,North,New York,Electronics,Phone,10,6300,1493.57
+ORD00495,2025-07-21,Customer_55,South,California,Office Supplies,Paper,6,1416,148.96
+ORD00496,2025-03-22,Customer_52,North,Illinois,Furniture,Cabinet,4,548,115.72
+ORD00497,2025-02-09,Customer_7,South,Illinois,Electronics,Headphones,5,3535,1017.67
+ORD00498,2025-11-08,Customer_7,East,Illinois,Furniture,Chair,3,2121,583.34
+ORD00499,2025-06-20,Customer_43,East,Illinois,Furniture,Desk,8,3848,736.46
+ORD00500,2025-03-01,Customer_21,South,California,Furniture,Cabinet,6,2748,327.48
+ORD00501,2025-12-11,Customer_57,West,Florida,Furniture,Cabinet,3,2145,299.63
+ORD00502,2025-02-06,Customer_42,North,New York,Furniture,Desk,8,4672,1274.63
+ORD00503,2025-11-03,Customer_47,North,Texas,Electronics,Laptop,5,3855,975.93
+ORD00504,2025-04-02,Customer_36,East,Illinois,Office Supplies,Notebook,7,4368,932.47
+ORD00505,2025-04-25,Customer_38,East,California,Electronics,Headphones,6,2526,442.76
+ORD00506,2025-09-01,Customer_43,South,Illinois,Electronics,Phone,7,2744,656.64
+ORD00507,2025-03-19,Customer_37,South,Florida,Electronics,Monitor,8,1464,87.99
+ORD00508,2025-05-12,Customer_15,North,California,Furniture,Table,4,336,49.4
+ORD00509,2025-11-11,Customer_7,East,New York,Furniture,Desk,1,60,8.65
+ORD00510,2025-11-27,Customer_5,East,Florida,Furniture,Desk,6,3726,667.3
+ORD00511,2025-08-20,Customer_1,South,Florida,Furniture,Desk,6,3108,334.1
+ORD00512,2025-03-06,Customer_11,East,Illinois,Office Supplies,Printer,5,1180,254.03
+ORD00513,2025-02-16,Customer_44,West,Florida,Furniture,Desk,6,4542,897.94
+ORD00514,2025-04-02,Customer_9,South,California,Office Supplies,Printer,7,294,80.17
+ORD00515,2025-05-06,Customer_34,West,Illinois,Electronics,Laptop,1,190,51.23
+ORD00516,2025-04-15,Customer_39,West,Florida,Office Supplies,Paper,5,535,56.09
+ORD00517,2025-10-27,Customer_50,South,Illinois,Furniture,Table,10,1660,152.6
+ORD00518,2025-10-19,Customer_5,South,Florida,Office Supplies,Notebook,6,2904,241.19
+ORD00519,2025-09-22,Customer_27,South,Illinois,Electronics,Laptop,4,2220,209.47
+ORD00520,2025-09-17,Customer_49,North,Texas,Office Supplies,Notebook,10,590,126.76
+ORD00521,2025-11-21,Customer_28,West,New York,Office Supplies,Printer,9,189,42.41
+ORD00522,2025-07-12,Customer_38,North,Florida,Furniture,Desk,4,2052,233.17
+ORD00523,2025-10-18,Customer_27,East,California,Electronics,Laptop,2,620,140.92
+ORD00524,2025-02-17,Customer_1,West,California,Electronics,Monitor,10,5550,844.77
+ORD00525,2025-11-19,Customer_17,East,Illinois,Electronics,Headphones,3,1368,261.52
+ORD00526,2025-07-25,Customer_14,West,Illinois,Office Supplies,Notebook,5,3580,338.95
+ORD00527,2025-05-10,Customer_37,East,Florida,Office Supplies,Paper,9,4635,1222.48
+ORD00528,2025-04-15,Customer_51,South,Texas,Office Supplies,Paper,2,1570,278.02
+ORD00529,2025-12-22,Customer_46,North,California,Furniture,Cabinet,9,5832,1697.94
+ORD00530,2025-08-20,Customer_28,North,Texas,Electronics,Monitor,2,336,35.43
+ORD00531,2025-12-13,Customer_60,West,Illinois,Electronics,Monitor,10,580,132.18
+ORD00532,2025-11-16,Customer_29,North,California,Office Supplies,Pen,1,199,19.64
+ORD00533,2025-12-08,Customer_40,South,Texas,Office Supplies,Pen,9,4932,541.6
+ORD00534,2025-05-25,Customer_26,East,Florida,Electronics,Headphones,3,324,63.67
+ORD00535,2025-12-03,Customer_59,North,Illinois,Office Supplies,Pen,1,774,179.21
+ORD00536,2025-06-27,Customer_18,South,Illinois,Office Supplies,Paper,10,3760,615.47
+ORD00537,2025-05-06,Customer_27,North,Illinois,Furniture,Chair,10,240,42.19
+ORD00538,2025-05-18,Customer_53,East,Florida,Furniture,Cabinet,2,1090,207.96
+ORD00539,2025-11-15,Customer_58,North,Florida,Electronics,Laptop,6,2934,335.81
+ORD00540,2025-12-08,Customer_52,East,Florida,Furniture,Table,4,2852,510.87
+ORD00541,2025-05-03,Customer_26,East,Texas,Electronics,Phone,5,1370,231.72
+ORD00542,2025-05-06,Customer_48,South,Florida,Furniture,Desk,4,2428,263.96
+ORD00543,2025-04-07,Customer_54,South,Illinois,Electronics,Monitor,5,1155,102.79
+ORD00544,2025-11-22,Customer_32,North,Illinois,Electronics,Laptop,2,200,52.4
+ORD00545,2025-08-19,Customer_56,East,Florida,Furniture,Desk,10,3420,1012.66
+ORD00546,2025-04-25,Customer_37,South,Texas,Office Supplies,Notebook,5,2135,362.05
+ORD00547,2025-06-13,Customer_56,South,Florida,Office Supplies,Printer,1,534,119.92
+ORD00548,2025-01-01,Customer_44,South,Florida,Furniture,Chair,6,4350,571.41
+ORD00549,2025-09-09,Customer_16,East,Florida,Office Supplies,Pen,5,1055,149.26
+ORD00550,2025-07-23,Customer_49,East,New York,Furniture,Cabinet,7,1645,197.25
+ORD00551,2025-10-22,Customer_15,North,New York,Electronics,Phone,10,1540,290.81
+ORD00552,2025-12-05,Customer_31,North,California,Furniture,Cabinet,4,676,118.23
+ORD00553,2025-12-11,Customer_51,West,New York,Office Supplies,Pen,9,5094,970.58
+ORD00554,2025-02-23,Customer_11,North,California,Office Supplies,Pen,1,427,72.22
+ORD00555,2025-12-11,Customer_17,East,New York,Office Supplies,Pen,2,960,130.59
+ORD00556,2025-11-20,Customer_13,South,New York,Furniture,Table,2,758,99.5
+ORD00557,2025-08-03,Customer_25,East,Florida,Office Supplies,Paper,8,6192,1653.66
+ORD00558,2025-11-20,Customer_37,West,Texas,Office Supplies,Printer,6,2706,244.89
+ORD00559,2025-11-10,Customer_46,East,Illinois,Electronics,Headphones,6,2064,243.16
+ORD00560,2025-10-17,Customer_29,West,California,Furniture,Desk,6,4710,1241.33
+ORD00561,2025-05-24,Customer_45,North,California,Electronics,Phone,4,2788,416.14
+ORD00562,2025-09-02,Customer_2,West,Illinois,Electronics,Laptop,2,1008,76.59
+ORD00563,2025-11-13,Customer_20,South,California,Office Supplies,Pen,3,318,51.13
+ORD00564,2025-03-01,Customer_3,East,New York,Electronics,Headphones,3,1677,279.72
+ORD00565,2025-08-05,Customer_45,South,Illinois,Office Supplies,Notebook,5,2905,603.55
+ORD00566,2025-09-21,Customer_41,East,New York,Office Supplies,Notebook,10,4650,859.86
+ORD00567,2025-06-14,Customer_17,South,New York,Electronics,Laptop,8,2680,134.06
+ORD00568,2025-08-18,Customer_1,West,Florida,Electronics,Monitor,6,1878,98.19
+ORD00569,2025-04-26,Customer_1,East,California,Furniture,Cabinet,5,3155,853.56
+ORD00570,2025-03-23,Customer_48,West,Florida,Furniture,Desk,7,1925,222.81
+ORD00571,2025-10-26,Customer_45,East,New York,Furniture,Table,4,2196,336.48
+ORD00572,2025-05-04,Customer_41,West,Illinois,Electronics,Headphones,3,477,56.3
+ORD00573,2025-06-01,Customer_10,North,Illinois,Office Supplies,Printer,8,1696,163.64
+ORD00574,2025-03-23,Customer_29,North,California,Electronics,Laptop,5,1475,129.31
+ORD00575,2025-07-10,Customer_51,West,New York,Furniture,Cabinet,4,1480,331.87
+ORD00576,2025-03-02,Customer_18,West,Texas,Electronics,Headphones,6,612,58.39
+ORD00577,2025-02-25,Customer_46,South,Florida,Furniture,Cabinet,7,224,25.04
+ORD00578,2025-12-25,Customer_7,South,Florida,Electronics,Headphones,4,1964,432.79
+ORD00579,2025-11-24,Customer_3,North,New York,Furniture,Cabinet,6,1092,228.92
+ORD00580,2025-11-07,Customer_8,South,Florida,Electronics,Monitor,6,438,23.55
+ORD00581,2025-07-26,Customer_16,North,Texas,Furniture,Cabinet,10,1420,315.38
+ORD00582,2025-04-06,Customer_32,North,Illinois,Electronics,Monitor,6,666,188.29
+ORD00583,2025-06-21,Customer_10,North,California,Office Supplies,Notebook,1,81,8.76
+ORD00584,2025-12-07,Customer_2,West,New York,Office Supplies,Paper,6,2814,317.06
+ORD00585,2025-08-18,Customer_19,West,California,Electronics,Phone,8,5944,1105.02
+ORD00586,2025-10-28,Customer_36,South,Texas,Furniture,Desk,8,2408,390.93
+ORD00587,2025-08-01,Customer_50,West,California,Furniture,Chair,9,3555,728.54
+ORD00588,2025-06-24,Customer_5,West,California,Furniture,Cabinet,10,2640,637.38
+ORD00589,2025-06-14,Customer_42,East,Texas,Electronics,Laptop,10,3090,558.67
+ORD00590,2025-03-28,Customer_3,South,Texas,Electronics,Headphones,1,152,14.88
+ORD00591,2025-07-22,Customer_32,East,Texas,Electronics,Monitor,10,6770,712.07
+ORD00592,2025-04-21,Customer_32,North,Florida,Office Supplies,Printer,2,66,9.26
+ORD00593,2025-12-02,Customer_53,East,Illinois,Office Supplies,Printer,7,2779,649.11
+ORD00594,2025-09-04,Customer_7,South,Illinois,Furniture,Cabinet,2,482,46.93
+ORD00595,2025-11-06,Customer_36,West,Texas,Office Supplies,Pen,4,2412,527.32
+ORD00596,2025-03-26,Customer_12,West,Illinois,Office Supplies,Pen,7,882,189.09
+ORD00597,2025-06-11,Customer_36,East,New York,Office Supplies,Notebook,10,4730,1140.15
+ORD00598,2025-04-19,Customer_35,South,Florida,Furniture,Table,6,3858,540.13
+ORD00599,2025-01-24,Customer_3,East,Illinois,Furniture,Chair,8,3408,611.4
+ORD00600,2025-04-07,Customer_55,East,Texas,Furniture,Table,1,327,91.49
+ORD00601,2025-10-05,Customer_7,North,Florida,Office Supplies,Pen,9,5436,483.95
+ORD00602,2025-04-08,Customer_17,East,Texas,Furniture,Cabinet,6,3696,710.62
+ORD00603,2025-06-26,Customer_31,South,Florida,Electronics,Laptop,2,1520,302.19
+ORD00604,2025-10-13,Customer_6,North,New York,Furniture,Table,1,768,207.32
+ORD00605,2025-04-24,Customer_42,North,Florida,Furniture,Chair,7,1001,126.32
+ORD00606,2025-10-05,Customer_21,South,California,Electronics,Laptop,6,3432,749.58
+ORD00607,2025-10-19,Customer_33,North,California,Furniture,Cabinet,8,6320,773.86
+ORD00608,2025-06-03,Customer_31,North,Illinois,Furniture,Cabinet,3,465,53.77
+ORD00609,2025-12-05,Customer_49,South,Florida,Furniture,Desk,9,4176,718.13
+ORD00610,2025-09-20,Customer_48,South,California,Office Supplies,Printer,10,2200,256.44
+ORD00611,2025-10-03,Customer_8,West,Florida,Furniture,Table,6,4326,592.99
+ORD00612,2025-11-01,Customer_50,East,California,Furniture,Table,6,3768,768.88
+ORD00613,2025-08-02,Customer_60,South,California,Furniture,Table,10,1690,150.41
+ORD00614,2025-12-02,Customer_16,South,New York,Office Supplies,Printer,2,270,36.67
+ORD00615,2025-08-01,Customer_22,South,Illinois,Electronics,Phone,5,2400,242.28
+ORD00616,2025-08-20,Customer_47,South,Texas,Office Supplies,Notebook,5,2905,568.66
+ORD00617,2025-05-06,Customer_4,East,California,Office Supplies,Pen,9,576,36.44
+ORD00618,2025-07-22,Customer_18,East,Texas,Office Supplies,Printer,1,88,10.83
+ORD00619,2025-07-17,Customer_46,North,New York,Office Supplies,Notebook,7,1792,477.91
+ORD00620,2025-04-17,Customer_30,North,Texas,Office Supplies,Paper,2,420,117.84
+ORD00621,2025-07-24,Customer_11,North,New York,Furniture,Table,6,3126,434.03
+ORD00622,2025-05-26,Customer_4,East,Florida,Furniture,Chair,4,2132,609.82
+ORD00623,2025-06-13,Customer_43,South,Texas,Furniture,Cabinet,4,700,126.13
+ORD00624,2025-11-08,Customer_27,South,Illinois,Office Supplies,Paper,10,6600,1033.67
+ORD00625,2025-08-18,Customer_9,South,California,Furniture,Desk,10,3570,948.36
+ORD00626,2025-07-25,Customer_10,South,New York,Furniture,Chair,9,1422,269.23
+ORD00627,2025-06-27,Customer_57,South,Texas,Office Supplies,Pen,2,416,112.33
+ORD00628,2025-08-24,Customer_60,East,California,Furniture,Desk,7,2310,177.16
+ORD00629,2025-10-20,Customer_18,South,Illinois,Electronics,Phone,1,800,86.18
+ORD00630,2025-12-25,Customer_31,South,Illinois,Electronics,Headphones,6,606,138.17
+ORD00631,2025-08-16,Customer_9,South,California,Furniture,Desk,3,1248,72.46
+ORD00632,2025-04-24,Customer_43,South,California,Electronics,Laptop,5,2210,208.34
+ORD00633,2025-12-11,Customer_56,West,California,Furniture,Cabinet,10,5210,787.84
+ORD00634,2025-07-24,Customer_21,West,Illinois,Electronics,Laptop,10,7720,1390.85
+ORD00635,2025-04-17,Customer_35,West,Texas,Furniture,Cabinet,8,504,90.23
+ORD00636,2025-05-15,Customer_26,East,New York,Office Supplies,Notebook,1,214,19.61
+ORD00637,2025-12-17,Customer_58,South,Florida,Furniture,Cabinet,10,750,54.46
+ORD00638,2025-10-23,Customer_35,South,Florida,Office Supplies,Notebook,2,408,53.39
+ORD00639,2025-10-23,Customer_58,South,Florida,Electronics,Laptop,3,1452,163.38
+ORD00640,2025-12-04,Customer_6,North,Florida,Office Supplies,Pen,3,2265,161.55
+ORD00641,2025-09-20,Customer_11,West,Illinois,Office Supplies,Notebook,7,5348,326.1
+ORD00642,2025-11-28,Customer_10,South,California,Electronics,Phone,6,3594,870.79
+ORD00643,2025-05-24,Customer_50,West,New York,Electronics,Phone,7,2345,186.17
+ORD00644,2025-10-25,Customer_17,North,Florida,Electronics,Headphones,4,92,24.27
+ORD00645,2025-08-08,Customer_14,West,Florida,Office Supplies,Notebook,1,642,103.02
+ORD00646,2025-04-18,Customer_18,South,Texas,Office Supplies,Paper,10,260,22.64
+ORD00647,2025-03-28,Customer_3,East,New York,Office Supplies,Printer,6,342,21.29
+ORD00648,2025-11-10,Customer_40,South,Florida,Furniture,Table,3,555,156.99
+ORD00649,2025-06-13,Customer_53,North,Florida,Electronics,Laptop,5,1750,215.61
+ORD00650,2025-05-11,Customer_34,West,Illinois,Electronics,Phone,2,1462,327.43
+ORD00651,2025-10-24,Customer_41,North,Florida,Office Supplies,Pen,1,131,20.54
+ORD00652,2025-10-20,Customer_23,South,Illinois,Furniture,Cabinet,5,2790,501.99
+ORD00653,2025-03-20,Customer_15,East,California,Office Supplies,Printer,8,4192,333.48
+ORD00654,2025-04-26,Customer_40,West,Florida,Furniture,Chair,2,1550,206.84
+ORD00655,2025-11-07,Customer_45,East,New York,Office Supplies,Printer,4,124,15.74
+ORD00656,2025-01-04,Customer_44,East,New York,Office Supplies,Notebook,9,3159,730.04
+ORD00657,2025-04-11,Customer_54,East,Florida,Office Supplies,Notebook,1,199,49.61
+ORD00658,2025-03-21,Customer_30,East,Florida,Office Supplies,Notebook,3,1539,433.92
+ORD00659,2025-10-24,Customer_44,East,Illinois,Electronics,Laptop,9,2934,299.46
+ORD00660,2025-02-05,Customer_18,North,New York,Office Supplies,Notebook,6,2292,473.59
+ORD00661,2025-07-06,Customer_39,North,New York,Electronics,Monitor,10,6400,1455.74
+ORD00662,2025-08-08,Customer_24,West,New York,Furniture,Desk,7,756,137.04
+ORD00663,2025-01-25,Customer_13,North,Florida,Electronics,Laptop,2,806,201.3
+ORD00664,2025-06-16,Customer_47,East,New York,Office Supplies,Paper,3,642,155.6
+ORD00665,2025-03-07,Customer_47,North,Florida,Electronics,Headphones,9,6408,1463.71
+ORD00666,2025-05-02,Customer_44,North,New York,Office Supplies,Notebook,2,48,13.07
+ORD00667,2025-12-10,Customer_2,East,California,Electronics,Monitor,9,6246,625.47
+ORD00668,2025-06-25,Customer_29,North,New York,Furniture,Desk,5,2825,252.48
+ORD00669,2025-09-17,Customer_7,South,Illinois,Electronics,Monitor,1,657,123.08
+ORD00670,2025-05-19,Customer_16,South,Texas,Furniture,Table,3,2223,451.97
+ORD00671,2025-01-05,Customer_2,West,Texas,Furniture,Chair,9,4266,622.41
+ORD00672,2025-03-23,Customer_39,West,Illinois,Electronics,Monitor,7,2947,377.54
+ORD00673,2025-08-19,Customer_9,North,Florida,Electronics,Laptop,9,900,147.51
+ORD00674,2025-04-08,Customer_10,East,New York,Office Supplies,Notebook,8,4008,384.12
+ORD00675,2025-08-16,Customer_2,North,Florida,Office Supplies,Printer,6,2112,291.16
+ORD00676,2025-06-20,Customer_37,South,Illinois,Furniture,Chair,3,927,140.37
+ORD00677,2025-09-21,Customer_5,East,Illinois,Office Supplies,Notebook,2,706,106.04
+ORD00678,2025-04-18,Customer_11,West,Florida,Furniture,Chair,4,2620,354.17
+ORD00679,2025-07-19,Customer_51,East,Illinois,Office Supplies,Paper,10,4610,429.98
+ORD00680,2025-12-19,Customer_54,West,Texas,Office Supplies,Notebook,2,1554,204.11
+ORD00681,2025-05-13,Customer_5,North,Illinois,Electronics,Headphones,8,1600,210.96
+ORD00682,2025-04-27,Customer_9,North,California,Office Supplies,Paper,1,112,18.28
+ORD00683,2025-10-15,Customer_13,South,New York,Furniture,Table,7,4550,876.19
+ORD00684,2025-12-12,Customer_6,North,Illinois,Office Supplies,Notebook,5,2325,608.94
+ORD00685,2025-09-02,Customer_1,East,Texas,Furniture,Table,1,398,106.04
+ORD00686,2025-10-13,Customer_41,East,Florida,Electronics,Headphones,7,5173,752.11
+ORD00687,2025-03-16,Customer_9,South,Illinois,Office Supplies,Notebook,4,2792,728.24
+ORD00688,2025-05-28,Customer_43,South,California,Furniture,Chair,7,1239,84.17
+ORD00689,2025-08-22,Customer_28,South,Texas,Electronics,Phone,3,2274,478.82
+ORD00690,2025-10-14,Customer_40,South,Florida,Furniture,Cabinet,8,5856,1101.0
+ORD00691,2025-04-06,Customer_28,North,Illinois,Furniture,Cabinet,7,2681,701.62
+ORD00692,2025-07-18,Customer_37,East,Texas,Electronics,Laptop,9,2655,509.86
+ORD00693,2025-10-16,Customer_45,North,California,Office Supplies,Pen,6,810,134.65
+ORD00694,2025-02-08,Customer_31,North,Illinois,Electronics,Monitor,9,5796,1178.09
+ORD00695,2025-08-15,Customer_33,West,Illinois,Furniture,Table,9,279,43.32
+ORD00696,2025-01-23,Customer_60,East,Illinois,Furniture,Table,5,955,62.41
+ORD00697,2025-10-02,Customer_43,East,Illinois,Furniture,Chair,10,1930,234.89
+ORD00698,2025-02-28,Customer_51,East,New York,Electronics,Phone,3,1611,328.56
+ORD00699,2025-12-04,Customer_39,South,Illinois,Furniture,Desk,5,170,36.51
+ORD00700,2025-12-08,Customer_32,South,Illinois,Furniture,Chair,3,861,116.85
+ORD00701,2025-03-27,Customer_32,West,Florida,Electronics,Phone,3,1887,406.02
+ORD00702,2025-10-24,Customer_54,East,Texas,Office Supplies,Pen,3,705,168.4
+ORD00703,2025-08-13,Customer_31,East,Florida,Electronics,Phone,1,191,27.69
+ORD00704,2025-05-05,Customer_34,West,Texas,Office Supplies,Pen,7,3535,996.18
+ORD00705,2025-06-17,Customer_44,North,Texas,Furniture,Table,7,4998,1444.65
+ORD00706,2025-05-11,Customer_18,East,Texas,Furniture,Table,10,6870,1467.33
+ORD00707,2025-12-08,Customer_47,South,Illinois,Furniture,Table,8,5688,1248.12
+ORD00708,2025-01-22,Customer_1,North,Texas,Electronics,Headphones,6,3480,259.0
+ORD00709,2025-04-24,Customer_19,East,California,Electronics,Laptop,8,3032,169.56
+ORD00710,2025-11-27,Customer_14,North,Texas,Electronics,Laptop,1,628,165.86
+ORD00711,2025-11-19,Customer_52,South,Texas,Electronics,Phone,7,4844,548.99
+ORD00712,2025-08-09,Customer_50,West,New York,Furniture,Table,2,1348,121.98
+ORD00713,2025-07-13,Customer_22,North,New York,Electronics,Monitor,5,415,39.21
+ORD00714,2025-10-13,Customer_12,West,Texas,Electronics,Phone,8,1800,333.28
+ORD00715,2025-11-04,Customer_59,West,New York,Furniture,Chair,4,2592,152.19
+ORD00716,2025-05-25,Customer_29,North,Florida,Electronics,Phone,10,7650,1631.1
+ORD00717,2025-07-09,Customer_10,East,Florida,Electronics,Laptop,1,700,125.19
+ORD00718,2025-07-28,Customer_47,North,Illinois,Furniture,Desk,8,3728,189.48
+ORD00719,2025-10-18,Customer_60,East,New York,Office Supplies,Pen,8,1152,172.98
+ORD00720,2025-09-28,Customer_22,North,Florida,Office Supplies,Pen,2,788,167.02
+ORD00721,2025-07-22,Customer_13,East,Florida,Electronics,Laptop,9,540,112.13
+ORD00722,2025-11-15,Customer_48,South,California,Furniture,Chair,8,848,83.34
+ORD00723,2025-08-13,Customer_5,East,Florida,Office Supplies,Notebook,10,2640,769.94
+ORD00724,2025-01-11,Customer_51,North,Florida,Electronics,Laptop,1,367,37.77
+ORD00725,2025-11-28,Customer_56,South,Illinois,Office Supplies,Paper,9,4401,1237.58
+ORD00726,2025-11-01,Customer_31,North,California,Electronics,Phone,3,1560,83.6
+ORD00727,2025-02-15,Customer_40,South,Illinois,Office Supplies,Printer,1,334,84.99
+ORD00728,2025-10-26,Customer_40,South,Texas,Electronics,Phone,2,1058,165.63
+ORD00729,2025-02-22,Customer_37,South,New York,Office Supplies,Paper,7,2464,593.96
+ORD00730,2025-02-04,Customer_18,South,Florida,Office Supplies,Paper,3,1089,244.02
+ORD00731,2025-04-19,Customer_3,South,Texas,Office Supplies,Notebook,3,1407,343.89
+ORD00732,2025-01-01,Customer_12,North,Illinois,Electronics,Monitor,8,816,125.71
+ORD00733,2025-03-21,Customer_18,West,Florida,Furniture,Desk,3,693,197.17
+ORD00734,2025-03-23,Customer_32,North,New York,Office Supplies,Pen,1,630,97.46
+ORD00735,2025-02-17,Customer_7,East,Illinois,Office Supplies,Paper,4,864,143.47
+ORD00736,2025-01-07,Customer_8,South,Florida,Office Supplies,Notebook,4,1212,114.03
+ORD00737,2025-11-12,Customer_19,South,Florida,Office Supplies,Pen,1,75,10.02
+ORD00738,2025-12-02,Customer_60,South,California,Furniture,Chair,1,126,21.58
+ORD00739,2025-12-15,Customer_38,East,Florida,Electronics,Phone,2,520,123.12
+ORD00740,2025-06-08,Customer_7,South,Florida,Furniture,Desk,4,528,75.97
+ORD00741,2025-10-16,Customer_4,West,California,Electronics,Phone,2,1004,283.1
+ORD00742,2025-06-05,Customer_30,South,New York,Furniture,Table,3,1248,125.49
+ORD00743,2025-10-02,Customer_18,South,Texas,Electronics,Headphones,1,728,119.86
+ORD00744,2025-05-20,Customer_11,South,Illinois,Electronics,Phone,6,1470,105.28
+ORD00745,2025-10-16,Customer_54,West,New York,Office Supplies,Printer,8,1928,448.27
+ORD00746,2025-06-14,Customer_38,South,Illinois,Office Supplies,Paper,4,1092,304.06
+ORD00747,2025-01-16,Customer_47,North,Florida,Electronics,Headphones,7,455,77.27
+ORD00748,2025-08-08,Customer_6,North,Florida,Office Supplies,Paper,2,966,80.35
+ORD00749,2025-02-01,Customer_31,East,California,Furniture,Cabinet,4,2732,722.56
+ORD00750,2025-08-15,Customer_50,South,Florida,Office Supplies,Paper,10,440,108.88
+ORD00751,2025-11-01,Customer_56,North,Florida,Furniture,Table,8,5920,1081.76
+ORD00752,2025-05-23,Customer_40,South,Texas,Furniture,Table,7,5530,1293.69
+ORD00753,2025-06-02,Customer_8,West,New York,Electronics,Headphones,9,6390,1308.57
+ORD00754,2025-11-18,Customer_46,North,Illinois,Furniture,Desk,6,1194,101.01
+ORD00755,2025-02-21,Customer_31,South,California,Furniture,Table,4,2288,316.15
+ORD00756,2025-07-09,Customer_4,North,New York,Furniture,Table,9,6444,1051.03
+ORD00757,2025-08-23,Customer_35,East,Florida,Office Supplies,Pen,9,1305,326.22
+ORD00758,2025-08-03,Customer_6,West,California,Office Supplies,Pen,2,424,122.78
+ORD00759,2025-05-04,Customer_45,South,Florida,Electronics,Phone,2,376,101.05
+ORD00760,2025-07-22,Customer_35,South,Florida,Office Supplies,Pen,1,320,49.61
+ORD00761,2025-04-03,Customer_2,South,Illinois,Office Supplies,Pen,1,318,48.63
+ORD00762,2025-10-22,Customer_45,West,Florida,Furniture,Table,6,3102,595.0
+ORD00763,2025-04-16,Customer_24,East,Texas,Furniture,Desk,3,858,118.64
+ORD00764,2025-03-23,Customer_35,East,California,Furniture,Desk,3,1959,509.01
+ORD00765,2025-04-04,Customer_3,East,Illinois,Office Supplies,Paper,3,555,88.92
+ORD00766,2025-09-23,Customer_3,East,New York,Furniture,Desk,3,690,98.83
+ORD00767,2025-05-04,Customer_59,North,Florida,Office Supplies,Notebook,3,1698,411.14
+ORD00768,2025-01-24,Customer_35,East,New York,Furniture,Cabinet,6,1074,294.27
+ORD00769,2025-12-15,Customer_22,North,Florida,Office Supplies,Printer,3,1794,152.23
+ORD00770,2025-01-13,Customer_40,South,Florida,Office Supplies,Pen,2,670,48.99
+ORD00771,2025-04-19,Customer_34,South,New York,Electronics,Phone,10,6760,376.11
+ORD00772,2025-11-03,Customer_33,West,California,Office Supplies,Notebook,8,5704,738.32
+ORD00773,2025-11-12,Customer_26,South,Florida,Office Supplies,Pen,9,693,101.54
+ORD00774,2025-06-10,Customer_29,North,California,Electronics,Headphones,5,1865,438.99
+ORD00775,2025-03-26,Customer_47,West,Florida,Furniture,Desk,8,2520,652.37
+ORD00776,2025-04-10,Customer_31,East,Texas,Office Supplies,Notebook,2,334,24.09
+ORD00777,2025-03-18,Customer_30,South,California,Furniture,Desk,5,2220,572.92
+ORD00778,2025-01-27,Customer_53,East,Illinois,Furniture,Table,9,4698,815.22
+ORD00779,2025-01-26,Customer_1,South,New York,Office Supplies,Pen,8,1992,575.7
+ORD00780,2025-11-22,Customer_58,East,Florida,Office Supplies,Paper,8,1176,203.41
+ORD00781,2025-02-25,Customer_18,West,Texas,Office Supplies,Pen,4,196,38.27
+ORD00782,2025-11-22,Customer_31,North,New York,Office Supplies,Printer,7,1988,519.5
+ORD00783,2025-03-11,Customer_30,South,New York,Electronics,Phone,10,790,49.95
+ORD00784,2025-06-02,Customer_19,East,Illinois,Furniture,Chair,7,4697,838.26
+ORD00785,2025-10-25,Customer_11,East,New York,Office Supplies,Pen,3,348,41.02
+ORD00786,2025-09-19,Customer_23,South,Texas,Office Supplies,Paper,6,708,127.12
+ORD00787,2025-06-06,Customer_7,South,California,Furniture,Desk,8,3528,909.85
+ORD00788,2025-09-28,Customer_35,North,Florida,Office Supplies,Notebook,10,7260,2025.6
+ORD00789,2025-08-12,Customer_20,East,California,Electronics,Headphones,3,111,30.24
+ORD00790,2025-03-23,Customer_20,North,Texas,Office Supplies,Paper,9,3330,273.65
+ORD00791,2025-04-10,Customer_9,South,California,Office Supplies,Printer,3,2172,339.27
+ORD00792,2025-08-25,Customer_28,North,California,Electronics,Laptop,2,78,4.54
+ORD00793,2025-01-16,Customer_8,East,Texas,Office Supplies,Printer,9,5643,707.7
+ORD00794,2025-10-07,Customer_38,South,California,Electronics,Monitor,2,292,16.74
+ORD00795,2025-06-12,Customer_11,South,Illinois,Electronics,Laptop,5,3065,229.19
+ORD00796,2025-04-23,Customer_13,East,California,Office Supplies,Printer,1,561,164.59
+ORD00797,2025-12-16,Customer_24,South,Florida,Electronics,Laptop,4,2144,204.13
+ORD00798,2025-04-17,Customer_15,West,Texas,Furniture,Table,7,3178,257.11
+ORD00799,2025-08-25,Customer_24,East,Illinois,Electronics,Laptop,9,1431,100.97
+ORD00800,2025-05-15,Customer_39,East,Florida,Furniture,Desk,2,828,156.06
+ORD00801,2025-02-27,Customer_52,West,New York,Furniture,Desk,7,1491,79.32
+ORD00802,2025-02-13,Customer_29,North,Texas,Office Supplies,Paper,8,5664,842.25
+ORD00803,2025-12-06,Customer_5,East,California,Office Supplies,Pen,10,1240,124.08
+ORD00804,2025-07-24,Customer_32,East,Illinois,Furniture,Table,2,516,123.36
+ORD00805,2025-08-22,Customer_39,West,Florida,Office Supplies,Pen,7,2688,233.44
+ORD00806,2025-05-16,Customer_32,South,California,Furniture,Chair,2,290,21.72
+ORD00807,2025-11-01,Customer_12,West,Illinois,Electronics,Monitor,2,1060,93.48
+ORD00808,2025-02-22,Customer_49,West,Florida,Office Supplies,Paper,10,1180,145.6
+ORD00809,2025-05-18,Customer_22,North,Texas,Furniture,Cabinet,8,4288,1157.89
+ORD00810,2025-06-28,Customer_25,West,Florida,Electronics,Laptop,7,3360,195.6
+ORD00811,2025-03-16,Customer_28,South,New York,Office Supplies,Notebook,5,3715,638.47
+ORD00812,2025-08-22,Customer_36,West,Florida,Electronics,Phone,10,7110,1256.13
+ORD00813,2025-10-13,Customer_40,East,New York,Furniture,Table,5,2630,171.89
+ORD00814,2025-06-12,Customer_52,North,New York,Office Supplies,Notebook,1,151,11.22
+ORD00815,2025-06-02,Customer_43,South,California,Furniture,Desk,6,2646,561.01
+ORD00816,2025-02-28,Customer_20,North,New York,Office Supplies,Paper,2,1448,79.54
+ORD00817,2025-11-28,Customer_28,West,New York,Furniture,Chair,1,491,109.98
+ORD00818,2025-07-19,Customer_25,East,Illinois,Office Supplies,Printer,1,344,86.72
+ORD00819,2025-08-17,Customer_52,East,California,Electronics,Monitor,4,1456,205.05
+ORD00820,2025-11-28,Customer_51,North,Illinois,Furniture,Desk,4,2112,257.32
+ORD00821,2025-07-26,Customer_15,North,Illinois,Electronics,Laptop,5,3035,600.83
+ORD00822,2025-09-16,Customer_28,South,New York,Furniture,Chair,2,1200,255.46
+ORD00823,2025-07-22,Customer_35,East,California,Furniture,Cabinet,9,2943,443.14
+ORD00824,2025-11-25,Customer_36,South,Texas,Office Supplies,Paper,9,4356,845.98
+ORD00825,2025-11-18,Customer_52,West,Illinois,Electronics,Laptop,8,2352,424.69
+ORD00826,2025-04-05,Customer_48,East,Florida,Furniture,Cabinet,8,1368,177.38
+ORD00827,2025-05-27,Customer_19,South,New York,Electronics,Phone,4,1768,267.79
+ORD00828,2025-01-08,Customer_52,East,Florida,Electronics,Headphones,3,648,123.09
+ORD00829,2025-01-07,Customer_11,East,California,Furniture,Chair,7,4774,547.1
+ORD00830,2025-11-28,Customer_3,West,Texas,Furniture,Chair,9,1800,476.81
+ORD00831,2025-05-28,Customer_5,West,New York,Electronics,Laptop,6,3816,569.44
+ORD00832,2025-02-19,Customer_48,North,Illinois,Office Supplies,Pen,3,783,136.33
+ORD00833,2025-02-25,Customer_52,East,New York,Electronics,Headphones,4,2536,637.7
+ORD00834,2025-04-05,Customer_7,South,California,Office Supplies,Pen,4,1812,289.68
+ORD00835,2025-08-18,Customer_24,North,New York,Furniture,Cabinet,10,770,129.91
+ORD00836,2025-06-16,Customer_46,East,New York,Electronics,Laptop,5,840,177.53
+ORD00837,2025-11-26,Customer_4,South,New York,Office Supplies,Notebook,1,777,98.93
+ORD00838,2025-02-18,Customer_56,South,Florida,Office Supplies,Notebook,6,4326,224.81
+ORD00839,2025-02-27,Customer_49,South,New York,Furniture,Desk,5,1640,434.36
+ORD00840,2025-06-26,Customer_50,West,Texas,Electronics,Monitor,8,5328,1420.5
+ORD00841,2025-07-27,Customer_22,West,Texas,Furniture,Desk,8,6192,1390.85
+ORD00842,2025-07-20,Customer_47,East,Florida,Office Supplies,Printer,2,760,182.78
+ORD00843,2025-08-26,Customer_42,South,Texas,Office Supplies,Notebook,3,1995,199.54
+ORD00844,2025-02-04,Customer_11,South,Illinois,Furniture,Desk,6,3654,956.4
+ORD00845,2025-08-16,Customer_56,South,New York,Office Supplies,Paper,7,2429,538.91
+ORD00846,2025-02-14,Customer_24,South,Florida,Furniture,Cabinet,5,1115,319.1
+ORD00847,2025-01-18,Customer_42,South,Texas,Office Supplies,Notebook,4,164,16.33
+ORD00848,2025-07-20,Customer_28,East,California,Office Supplies,Printer,3,210,60.8
+ORD00849,2025-01-23,Customer_34,West,Florida,Electronics,Headphones,10,1400,111.48
+ORD00850,2025-05-10,Customer_48,West,Florida,Office Supplies,Paper,4,860,135.73
+ORD00851,2025-05-24,Customer_44,South,Florida,Electronics,Phone,10,2400,365.11
+ORD00852,2025-05-08,Customer_40,West,California,Electronics,Monitor,1,317,62.05
+ORD00853,2025-01-16,Customer_9,East,Florida,Office Supplies,Paper,8,856,195.45
+ORD00854,2025-10-09,Customer_5,North,Illinois,Office Supplies,Printer,7,5411,341.05
+ORD00855,2025-10-22,Customer_52,North,Texas,Electronics,Monitor,8,3056,538.27
+ORD00856,2025-11-12,Customer_9,North,Illinois,Furniture,Desk,5,2120,243.95
+ORD00857,2025-08-05,Customer_6,East,Illinois,Office Supplies,Notebook,8,2936,250.88
+ORD00858,2025-03-16,Customer_56,East,New York,Electronics,Headphones,6,390,47.09
+ORD00859,2025-05-17,Customer_21,West,California,Furniture,Table,10,7990,1871.4
+ORD00860,2025-11-21,Customer_52,West,Texas,Furniture,Desk,3,1767,154.0
+ORD00861,2025-08-09,Customer_11,West,Florida,Electronics,Laptop,3,168,50.2
+ORD00862,2025-06-23,Customer_36,West,Florida,Furniture,Cabinet,1,472,36.87
+ORD00863,2025-06-03,Customer_14,East,California,Office Supplies,Paper,3,438,104.02
+ORD00864,2025-10-07,Customer_38,North,Illinois,Furniture,Desk,10,6990,1077.19
+ORD00865,2025-11-04,Customer_57,East,Texas,Electronics,Monitor,4,2120,467.1
+ORD00866,2025-06-19,Customer_60,North,New York,Office Supplies,Paper,2,846,48.41
+ORD00867,2025-11-09,Customer_39,North,New York,Furniture,Chair,8,3872,828.78
+ORD00868,2025-12-26,Customer_37,South,California,Furniture,Chair,6,4614,1155.3
+ORD00869,2025-12-03,Customer_36,West,Texas,Furniture,Cabinet,6,456,51.89
+ORD00870,2025-01-28,Customer_14,South,Florida,Electronics,Headphones,7,777,94.2
+ORD00871,2025-05-16,Customer_52,West,New York,Office Supplies,Paper,3,429,59.96
+ORD00872,2025-04-16,Customer_29,West,Florida,Electronics,Monitor,6,3264,622.65
+ORD00873,2025-07-26,Customer_24,South,Florida,Furniture,Cabinet,2,1588,116.3
+ORD00874,2025-11-08,Customer_42,South,Florida,Office Supplies,Printer,6,2964,363.61
+ORD00875,2025-05-05,Customer_9,East,California,Furniture,Cabinet,2,1018,126.1
+ORD00876,2025-01-17,Customer_7,West,Florida,Electronics,Laptop,9,882,146.56
+ORD00877,2025-06-09,Customer_38,North,Illinois,Office Supplies,Printer,10,2790,218.97
+ORD00878,2025-03-27,Customer_26,North,Texas,Office Supplies,Notebook,8,1624,437.16
+ORD00879,2025-12-15,Customer_49,West,Illinois,Furniture,Table,6,3726,504.25
+ORD00880,2025-02-24,Customer_39,East,Texas,Electronics,Headphones,4,836,153.48
+ORD00881,2025-01-06,Customer_42,West,Florida,Electronics,Headphones,7,973,259.98
+ORD00882,2025-08-10,Customer_40,East,Florida,Office Supplies,Pen,10,7630,548.66
+ORD00883,2025-02-27,Customer_2,South,Texas,Electronics,Phone,1,215,36.61
+ORD00884,2025-11-28,Customer_51,South,Texas,Electronics,Monitor,4,1864,451.89
+ORD00885,2025-01-04,Customer_11,South,Florida,Electronics,Headphones,8,3616,607.03
+ORD00886,2025-04-10,Customer_37,West,Texas,Furniture,Table,10,2680,139.28
+ORD00887,2025-08-24,Customer_38,East,Texas,Office Supplies,Notebook,7,3115,467.0
+ORD00888,2025-10-22,Customer_58,West,California,Office Supplies,Printer,10,7620,1387.43
+ORD00889,2025-09-03,Customer_18,West,Florida,Furniture,Chair,10,3430,595.78
+ORD00890,2025-12-14,Customer_2,South,New York,Office Supplies,Paper,6,2874,480.85
+ORD00891,2025-04-19,Customer_59,East,Illinois,Furniture,Cabinet,4,2156,178.49
+ORD00892,2025-11-21,Customer_48,East,Florida,Furniture,Desk,7,3122,641.45
+ORD00893,2025-08-05,Customer_12,South,California,Furniture,Cabinet,2,1406,105.77
+ORD00894,2025-04-07,Customer_36,North,Texas,Furniture,Table,8,2640,713.4
+ORD00895,2025-09-02,Customer_52,North,New York,Furniture,Cabinet,3,594,46.62
+ORD00896,2025-04-16,Customer_17,East,New York,Electronics,Laptop,2,1190,288.6
+ORD00897,2025-12-28,Customer_33,North,Texas,Office Supplies,Notebook,5,870,217.28
+ORD00898,2025-10-26,Customer_55,North,Illinois,Electronics,Laptop,2,1290,228.11
+ORD00899,2025-06-06,Customer_47,East,Florida,Electronics,Headphones,2,460,107.24
+ORD00900,2025-06-11,Customer_53,South,Texas,Electronics,Phone,3,2046,326.9
+ORD00901,2025-08-11,Customer_19,South,Texas,Furniture,Table,1,271,38.78
+ORD00902,2025-11-08,Customer_10,West,California,Furniture,Desk,6,3984,997.76
+ORD00903,2025-09-26,Customer_44,East,Texas,Furniture,Cabinet,7,3423,295.73
+ORD00904,2025-02-11,Customer_21,West,California,Electronics,Headphones,9,819,53.54
+ORD00905,2025-01-21,Customer_46,East,Florida,Electronics,Headphones,3,1824,495.12
+ORD00906,2025-12-24,Customer_21,East,Texas,Office Supplies,Pen,9,2979,819.38
+ORD00907,2025-07-15,Customer_42,South,Illinois,Office Supplies,Notebook,3,2211,496.08
+ORD00908,2025-05-03,Customer_3,East,Florida,Office Supplies,Paper,7,1554,279.9
+ORD00909,2025-02-17,Customer_36,East,Illinois,Office Supplies,Pen,5,1190,284.72
+ORD00910,2025-09-19,Customer_17,South,New York,Electronics,Headphones,1,48,14.24
+ORD00911,2025-05-21,Customer_33,East,Texas,Electronics,Laptop,1,401,95.9
+ORD00912,2025-10-24,Customer_1,West,New York,Electronics,Phone,8,2600,653.5
+ORD00913,2025-11-22,Customer_35,South,New York,Office Supplies,Pen,10,7510,909.72
+ORD00914,2025-03-23,Customer_25,South,Texas,Office Supplies,Pen,10,7080,1268.12
+ORD00915,2025-02-05,Customer_46,West,Florida,Electronics,Laptop,6,2910,212.61
+ORD00916,2025-04-15,Customer_5,East,Illinois,Furniture,Cabinet,3,1521,299.73
+ORD00917,2025-10-16,Customer_41,West,Florida,Office Supplies,Notebook,7,2030,472.85
+ORD00918,2025-09-05,Customer_32,West,California,Furniture,Chair,3,501,112.03
+ORD00919,2025-12-06,Customer_36,East,Texas,Furniture,Cabinet,8,424,32.9
+ORD00920,2025-01-17,Customer_10,North,New York,Furniture,Table,10,3160,940.91
+ORD00921,2025-01-26,Customer_10,South,Illinois,Furniture,Cabinet,5,2585,160.69
+ORD00922,2025-03-27,Customer_48,West,Texas,Furniture,Chair,5,1200,224.26
+ORD00923,2025-08-19,Customer_20,West,New York,Electronics,Headphones,1,447,75.46
+ORD00924,2025-03-17,Customer_41,West,Florida,Office Supplies,Notebook,10,1550,135.23
+ORD00925,2025-10-22,Customer_40,West,Florida,Office Supplies,Paper,6,666,183.19
+ORD00926,2025-11-15,Customer_48,East,Texas,Furniture,Desk,9,594,134.72
+ORD00927,2025-11-04,Customer_42,North,California,Office Supplies,Printer,5,2970,859.29
+ORD00928,2025-08-17,Customer_58,North,Texas,Office Supplies,Paper,4,3152,915.95
+ORD00929,2025-12-27,Customer_57,West,Texas,Furniture,Table,4,1084,163.09
+ORD00930,2025-06-14,Customer_12,West,Texas,Electronics,Monitor,8,344,50.05
+ORD00931,2025-09-06,Customer_19,South,California,Electronics,Monitor,2,242,58.58
+ORD00932,2025-11-06,Customer_4,East,California,Electronics,Laptop,5,2185,498.89
+ORD00933,2025-06-05,Customer_27,East,New York,Furniture,Cabinet,7,847,241.73
+ORD00934,2025-04-25,Customer_39,South,Florida,Electronics,Headphones,1,227,65.23
+ORD00935,2025-08-18,Customer_27,North,Florida,Furniture,Chair,1,345,52.4
+ORD00936,2025-09-19,Customer_44,North,California,Electronics,Phone,1,295,37.22
+ORD00937,2025-11-17,Customer_14,South,New York,Furniture,Desk,8,840,206.22
+ORD00938,2025-08-02,Customer_1,West,Illinois,Office Supplies,Pen,7,4116,877.8
+ORD00939,2025-08-09,Customer_39,East,Florida,Electronics,Monitor,1,81,21.11
+ORD00940,2025-05-02,Customer_11,North,New York,Electronics,Laptop,10,5420,806.64
+ORD00941,2025-09-09,Customer_57,West,California,Electronics,Monitor,3,2286,619.47
+ORD00942,2025-12-15,Customer_18,South,New York,Furniture,Table,5,3950,405.49
+ORD00943,2025-12-05,Customer_42,North,Illinois,Office Supplies,Notebook,6,216,11.03
+ORD00944,2025-09-23,Customer_46,West,Florida,Electronics,Laptop,3,1329,328.03
+ORD00945,2025-01-27,Customer_53,West,Texas,Office Supplies,Pen,2,1142,334.62
+ORD00946,2025-07-06,Customer_54,North,Texas,Furniture,Cabinet,10,3860,550.51
+ORD00947,2025-04-24,Customer_2,East,New York,Electronics,Phone,8,232,16.82
+ORD00948,2025-04-08,Customer_32,East,Texas,Office Supplies,Pen,5,3775,653.87
+ORD00949,2025-01-07,Customer_53,West,Texas,Office Supplies,Pen,10,2340,449.92
+ORD00950,2025-04-22,Customer_48,South,Texas,Furniture,Desk,3,1755,415.05
+ORD00951,2025-04-17,Customer_47,East,California,Electronics,Laptop,5,3015,898.43
+ORD00952,2025-05-22,Customer_36,West,Texas,Office Supplies,Notebook,9,5841,1228.02
+ORD00953,2025-07-28,Customer_27,East,Texas,Office Supplies,Notebook,1,350,60.86
+ORD00954,2025-04-02,Customer_18,West,Illinois,Office Supplies,Notebook,1,758,97.83
+ORD00955,2025-02-19,Customer_52,North,California,Furniture,Cabinet,4,1448,419.11
+ORD00956,2025-06-10,Customer_5,North,Texas,Electronics,Headphones,4,752,118.81
+ORD00957,2025-06-27,Customer_17,South,Texas,Electronics,Headphones,10,6610,724.39
+ORD00958,2025-09-26,Customer_16,North,Illinois,Furniture,Cabinet,1,361,87.01
+ORD00959,2025-02-03,Customer_4,North,Florida,Office Supplies,Pen,8,4896,1334.26
+ORD00960,2025-01-26,Customer_29,North,New York,Office Supplies,Notebook,2,300,19.93
+ORD00961,2025-01-10,Customer_55,West,Florida,Office Supplies,Printer,1,592,120.96
+ORD00962,2025-11-20,Customer_1,West,Florida,Furniture,Cabinet,4,2532,629.94
+ORD00963,2025-06-21,Customer_44,North,Florida,Office Supplies,Pen,10,1230,242.25
+ORD00964,2025-10-23,Customer_5,South,Illinois,Electronics,Phone,2,64,13.4
+ORD00965,2025-08-24,Customer_40,West,California,Furniture,Desk,6,2706,228.44
+ORD00966,2025-05-19,Customer_28,East,New York,Electronics,Phone,1,150,13.03
+ORD00967,2025-05-12,Customer_1,South,Texas,Furniture,Desk,10,3710,655.84
+ORD00968,2025-06-07,Customer_13,South,Texas,Office Supplies,Pen,1,452,44.0
+ORD00969,2025-12-11,Customer_55,East,Illinois,Furniture,Table,8,5072,784.51
+ORD00970,2025-01-16,Customer_15,North,California,Electronics,Phone,2,970,161.64
+ORD00971,2025-12-25,Customer_53,East,Florida,Electronics,Phone,4,2048,307.36
+ORD00972,2025-02-12,Customer_2,North,California,Electronics,Monitor,6,180,28.82
+ORD00973,2025-01-01,Customer_13,South,New York,Office Supplies,Paper,10,3880,406.38
+ORD00974,2025-09-08,Customer_12,South,Texas,Furniture,Desk,3,1101,287.05
+ORD00975,2025-03-13,Customer_42,North,New York,Electronics,Phone,1,713,90.03
+ORD00976,2025-11-06,Customer_34,West,Texas,Electronics,Laptop,6,2406,207.18
+ORD00977,2025-09-13,Customer_45,East,New York,Electronics,Headphones,4,864,254.23
+ORD00978,2025-10-07,Customer_55,East,California,Electronics,Monitor,1,650,72.67
+ORD00979,2025-09-19,Customer_57,West,California,Office Supplies,Printer,5,745,183.39
+ORD00980,2025-03-17,Customer_25,East,Florida,Office Supplies,Notebook,10,860,81.48
+ORD00981,2025-12-16,Customer_46,West,Florida,Office Supplies,Pen,6,3348,653.85
+ORD00982,2025-01-07,Customer_15,South,Florida,Office Supplies,Paper,10,6850,1020.48
+ORD00983,2025-10-06,Customer_60,East,New York,Furniture,Chair,7,2842,237.54
+ORD00984,2025-09-12,Customer_15,North,Florida,Electronics,Monitor,5,2375,371.75
+ORD00985,2025-06-26,Customer_32,East,New York,Furniture,Cabinet,7,3066,172.25
+ORD00986,2025-11-03,Customer_23,North,New York,Furniture,Chair,4,1164,286.89
+ORD00987,2025-02-12,Customer_3,South,New York,Electronics,Phone,2,282,61.7
+ORD00988,2025-11-28,Customer_18,South,Illinois,Furniture,Desk,5,3915,1172.94
+ORD00989,2025-01-25,Customer_20,East,New York,Office Supplies,Notebook,9,2583,739.91
+ORD00990,2025-11-17,Customer_49,South,Florida,Office Supplies,Paper,1,503,53.69
+ORD00991,2025-04-17,Customer_38,West,Florida,Office Supplies,Pen,4,2020,500.92
+ORD00992,2025-12-14,Customer_14,West,Florida,Furniture,Chair,4,1836,263.79
+ORD00993,2025-12-01,Customer_32,East,New York,Office Supplies,Paper,3,996,154.17
+ORD00994,2025-09-10,Customer_21,North,Illinois,Office Supplies,Printer,7,5089,1427.65
+ORD00995,2025-11-26,Customer_39,West,Florida,Electronics,Phone,6,3606,1035.55
+ORD00996,2025-04-16,Customer_7,East,Illinois,Electronics,Headphones,9,3735,783.42
+ORD00997,2025-02-22,Customer_36,South,Texas,Furniture,Cabinet,2,390,22.12
+ORD00998,2025-05-07,Customer_15,East,Illinois,Electronics,Laptop,2,830,135.84
+ORD00999,2025-03-11,Customer_56,West,Florida,Furniture,Desk,9,279,82.97
+ORD01000,2025-08-24,Customer_5,West,California,Electronics,Phone,9,4032,1079.01
